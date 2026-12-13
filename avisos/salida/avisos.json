@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-11-05 02:14",
+ "actualizado": "2026-12-13 23:14",
  "estado_fuentes": {
-  "boe": "ok (468 anuncios leídos)",
-  "bocyl": "ok (49 anuncios leídos)",
+  "boe": "ok (375 anuncios leídos)",
+  "bocyl": "ok (43 anuncios leídos)",
   "bopbu": "pendiente: Su servidor solo admite una versión antigua de TLS; falta decidir cómo leerlo sin rebajar la seguridad.",
   "Agronews Castilla y León": "ok (20 noticias leídas)"
  },
- "total": 13,
+ "total": 18,
  "aviso": "Resumen automático hecho por un programa, sin inteligencia artificial. Lo que vale es el texto oficial del enlace.",
  "items": [
   {
@@ -108,6 +108,225 @@
    "importe": "69.287.658,56 €"
   },
   {
+   "id": "BOE-B-2026-40570",
+   "fecha": "2026-12-11",
+   "fuente": "BOE",
+   "organismo": "",
+   "seccion": "V. Anuncios. - B. Otros anuncios oficiales",
+   "epigrafe": "",
+   "titulo": "Anuncio de la Confederación Hidrográfica del Duero, O.A., de información pública de la concesión de un aprovechamiento de aguas subterráneas para uso ganadero, en el término municipal de Vizcaínos (Burgos). Ref. expte.: C-0320/2026 (INTEGRA-AYE) BU.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40570",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40570.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "rural"
+   ],
+   "puntos": 31,
+   "tipo": "informacion",
+   "titulo_natural": "O.A., de información pública de la concesión de un aprovechamiento de aguas subterráneas para uso ganadero, en el término municipal de Vizcaínos (Burgos). Ref. expte.: C-0320/2026 (INTEGRA-AYE) BU",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Cualquiera puede consultar el proyecto y presentar alegaciones dentro del plazo que marca el anuncio.",
+   "a_quien": [
+    "agricultores y ganaderos",
+    "propietarios y vecinos de la zona"
+   ],
+   "plazo": "UN MES desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "RSS-95156c0b416e",
+   "fecha": "2026-11-13",
+   "fuente": "Agronews Castilla y León",
+   "organismo": "Agronews Castilla y León",
+   "seccion": "",
+   "epigrafe": "",
+   "titulo": "El consejero de Agricultura, Ganadería, Medio Rural y Política Ambiental, Joaquín Antonio Pino, presenta el estudio de costes de producción de la leche de vaca",
+   "enlace": "https://www.agronewscastillayleon.com/blog/jose-ignacio-falces/el-consejero-de-agricultura-ganaderia-medio-rural-y-politica-ambiental-joaquin-antonio-pino-presenta-el-estudio-de-costes-de-produccion-de-la-leche-de-vaca/",
+   "pdf": null,
+   "ambito": "region",
+   "categorias": [
+    "rural",
+    "cultura",
+    "noticias"
+   ],
+   "puntos": 30,
+   "tipo": "noticia",
+   "titulo_natural": "El consejero de Agricultura, Ganadería, Medio Rural y Política Ambiental, Joaquín Antonio Pino, presenta el estudio de costes de producción de la leche de vaca",
+   "resumen": "Es de ámbito Castilla y León. Noticia de un medio: el enlace lleva a la información completa.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": null,
+   "importe": null
+  },
+  {
+   "id": "BOCYL-f0f3de122558",
+   "fecha": "2026-12-11",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE VALLADOLID",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 9 de diciembre de 2026, conjunta de la Universidad de Valladolid y de la Consejería de Sanidad de la Junta de Castilla y León, por la que se resuelve, parcialmente, la convocatoria de pruebas selectivas para el acceso a la condición de Profesor Permanente Laboral vinculado fijo realizada por Resolución de 6 de junio de 2026.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-4.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-4.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "educacion"
+   ],
+   "puntos": 26,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se resuelve parcialmente, la convocatoria de pruebas selectivas para el acceso a la condición de Profesor Permanente Laboral vinculado fijo realizada por Resolución de 6 de junio de 2026",
+   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [],
+   "plazo": "dos meses desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-492ad0d75fb3",
+   "fecha": "2026-12-11",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE VALLADOLID",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 9 de diciembre de 2026, conjunta de la Universidad de Valladolid y de la Consejería de Sanidad de la Junta de Castilla y León, por la que se resuelve la convocatoria de pruebas selectivas para el acceso a la condición de Profesor Permanente Laboral vinculado fijo realizada por Resolución de 6 de junio de 2026.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-5.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-5.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "educacion"
+   ],
+   "puntos": 26,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se resuelve la convocatoria de pruebas selectivas para el acceso a la condición de Profesor Permanente Laboral vinculado fijo realizada por Resolución de 6 de junio de 2026",
+   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [],
+   "plazo": "dos meses desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-86f7a70e7b33",
+   "fecha": "2026-12-11",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE LA PRESIDENCIA",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 23 de noviembre de 2026, del Director Administrativo de la Fundación para la Promoción de los Valores y la Identidad de Castilla y León, sobre la convocatoria para la concesión de los premios de la música folk y tradicional de Castilla y León (Premios FYT Castilla y León) 2027.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-21.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-21.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "cultura"
+   ],
+   "puntos": 26,
+   "tipo": "convocatoria",
+   "titulo_natural": "Del Director Administrativo de la Fundación para la Promoción de los Valores y la Identidad de Castilla y León, sobre la convocatoria para la concesión de los premios de la música folk y tradicional de Castilla y León (Premios FYT…",
+   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "asociaciones y entidades sin ánimo de lucro"
+   ],
+   "plazo": "10 días hábiles desde la publicación",
+   "importe": "9.000,00 €"
+  },
+  {
+   "id": "BOCYL-10417c0183b5",
+   "fecha": "2026-12-11",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE EDUCACIÓN",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ORDEN EDU/1359/2026, de 4 de diciembre, por la que se resuelve la convocatoria para la selección de proyectos del programa Aula-Empresa+ Castilla y León, a desarrollar por centros docentes públicos de la Comunidad de Castilla y León durante el curso 2026/2027.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-28.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-28.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "educacion"
+   ],
+   "puntos": 26,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se resuelve la convocatoria para la selección de proyectos del programa Aula-Empresa+ Castilla y León, a desarrollar por centros docentes públicos de la Comunidad de Castilla y León durante el curso 2026/2027",
+   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "agricultores y ganaderos",
+    "personas emprendedoras, autónomas y pymes"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": "10.000,00 €"
+  },
+  {
+   "id": "RSS-080123ed67d0",
+   "fecha": "2026-12-13",
+   "fuente": "Agronews Castilla y León",
+   "organismo": "Agronews Castilla y León",
+   "seccion": "",
+   "epigrafe": "",
+   "titulo": "El Tribunal de Justicia Europeo sentencia que para cobrar la PAC lo importante es la actividad agraria del solicitante y no las actividades excluidas de sociedades vinculadas",
+   "enlace": "https://www.agronewscastillayleon.com/blog/celia-miravalles/pac-agricultor-sociedad-vinculada/",
+   "pdf": null,
+   "ambito": "region",
+   "categorias": [
+    "rural",
+    "noticias"
+   ],
+   "puntos": 24,
+   "tipo": "noticia",
+   "titulo_natural": "El Tribunal de Justicia Europeo sentencia que para cobrar la PAC lo importante es la actividad agraria del solicitante y no las actividades excluidas de sociedades vinculadas",
+   "resumen": "Es de ámbito Castilla y León. Noticia de un medio: el enlace lleva a la información completa.",
+   "a_quien": [],
+   "plazo": null,
+   "importe": null
+  },
+  {
+   "id": "BOCYL-029a97e5dc45",
+   "fecha": "2026-12-11",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 4 de diciembre de 2026, de la Dirección General de Deportes, por la que se aprueba la relación de deportistas integrantes del Centro de Tecnificación Deportiva de Baloncesto de Castilla y León.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-29.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-29.pdf",
+   "ambito": "region",
+   "categorias": [
+    "cultura",
+    "turismo"
+   ],
+   "puntos": 22,
+   "tipo": "otro",
+   "titulo_natural": "Se aprueba la relación de deportistas integrantes del Centro de Tecnificación Deportiva de Baloncesto de Castilla y León",
+   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOE-B-2026-40541",
+   "fecha": "2026-12-11",
+   "fuente": "BOE",
+   "organismo": "",
+   "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+   "epigrafe": "",
+   "titulo": "Anuncio de formalización de contratos de: Dirección General del Agua. Objeto: Contratación de servicios de mantenimiento, conservación y ayuda a la explotación de las presas de titularidad estatal gestionadas por la Confederación Hidrográfica del Segura, o.a. tt.mm. Varios. Expediente: 07.199-0037/0211.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40541",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40541.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural"
+   ],
+   "puntos": 21,
+   "tipo": "licitacion",
+   "titulo_natural": "Anuncio de formalización de contratos de: Dirección General del Agua. Objeto: Contratación de servicios de mantenimiento, conservación y ayuda a la explotación de las presas de titularidad estatal gestionadas por la Confederación…",
+   "resumen": "Es una contratación pública: solo interesa a empresas que quieran presentar oferta.",
+   "a_quien": [
+    "personas emprendedoras, autónomas y pymes"
+   ],
+   "plazo": null,
+   "importe": null
+  },
+  {
    "id": "BOE-A-2026-22616",
    "fecha": "2026-10-29",
    "fuente": "BOE",
@@ -131,32 +350,6 @@
     "ayuntamientos y entidades locales"
    ],
    "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "BOE-A-2026-22211",
-   "fecha": "2026-10-23",
-   "fuente": "BOE",
-   "organismo": "Premios",
-   "seccion": "III. Otras disposiciones",
-   "epigrafe": "Premios",
-   "titulo": "Orden APA/1111/2026, de 7 de octubre, por la que se modifica la Orden AAA/839/2015, de 29 de abril, por la que se establecen las bases reguladoras de la concesión de Premios de Excelencia a la Innovación para Mujeres Rurales.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22211",
-   "pdf": "https://www.boe.es/boe/dias/2026/10/23/pdfs/BOE-A-2026-22211.pdf",
-   "ambito": "nacional",
-   "categorias": [
-    "ayudas",
-    "rural"
-   ],
-   "puntos": 21,
-   "tipo": "bases",
-   "titulo_natural": "Se modifica la Orden AAA/839/2015, de 29 de abril, por la que se establecen las bases reguladoras de la concesión de Premios de Excelencia a la Innovación para Mujeres Rurales",
-   "resumen": "Son las normas de unas ayudas: sirven para saber con antelación si podrás pedirlas.",
-   "a_quien": [
-    "agricultores y ganaderos",
-    "ayuntamientos y entidades locales"
-   ],
-   "plazo": "diez días desde la publicación",
    "importe": null
   },
   {
@@ -206,80 +399,6 @@
     "asociaciones y entidades sin ánimo de lucro"
    ],
    "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "BOE-B-2026-35112",
-   "fecha": "2026-10-27",
-   "fuente": "BOE",
-   "organismo": "",
-   "seccion": "V. Anuncios. - B. Otros anuncios oficiales",
-   "epigrafe": "",
-   "titulo": "Anuncio de la Delegación del Gobierno en Castilla y León por el que se convoca para el levantamiento de actas previas a la ocupación de bienes y derechos afectados por las modificaciones en la línea subterránea 132 kV SET Martínez Montes – SET Tordesillas Renovables, que forma parte de la planta fotovoltaica El Espino, de 50,10 MW, en los términos municipales de Bercero, Vega de Valdetronco y Tordesillas, en la provincia de Valladolid.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-35112",
-   "pdf": "https://www.boe.es/boe/dias/2026/10/27/pdfs/BOE-B-2026-35112.pdf",
-   "ambito": "region",
-   "categorias": [
-    "energia"
-   ],
-   "puntos": 19,
-   "tipo": "convocatoria",
-   "titulo_natural": "Se convoca para el levantamiento de actas previas a la ocupación de bienes y derechos afectados por las modificaciones en la línea subterránea 132 kV SET Martínez Montes – SET Tordesillas Renovables, que forma parte de la planta f…",
-   "resumen": "Es de ámbito Castilla y León. Proyecto: planta fotovoltaica en la zona de Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
-   "a_quien": [
-    "ayuntamientos y entidades locales",
-    "propietarios y vecinos de la zona"
-   ],
-   "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "BOE-B-2026-34481",
-   "fecha": "2026-10-23",
-   "fuente": "BOE",
-   "organismo": "",
-   "seccion": "V. Anuncios. - B. Otros anuncios oficiales",
-   "epigrafe": "",
-   "titulo": "Anuncio de la Delegación del Gobierno en Castilla y León por el que se convoca para el levantamiento de actas previas a la ocupación de bienes y derechos afectados por las modificaciones en la línea subterránea 132 kV SET Martínez Montes – SET Tordesillas Renovables, que forma parte de la planta fotovoltaica El Espino, de 50,10 MW, en los términos municipales de Bercero, Vega de Valdetronco y Tordesillas, en la provincia de Valladolid.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-34481",
-   "pdf": "https://www.boe.es/boe/dias/2026/10/23/pdfs/BOE-B-2026-34481.pdf",
-   "ambito": "region",
-   "categorias": [
-    "energia"
-   ],
-   "puntos": 19,
-   "tipo": "convocatoria",
-   "titulo_natural": "Se convoca para el levantamiento de actas previas a la ocupación de bienes y derechos afectados por las modificaciones en la línea subterránea 132 kV SET Martínez Montes – SET Tordesillas Renovables, que forma parte de la planta f…",
-   "resumen": "Es de ámbito Castilla y León. Proyecto: planta fotovoltaica en la zona de Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
-   "a_quien": [
-    "ayuntamientos y entidades locales",
-    "propietarios y vecinos de la zona"
-   ],
-   "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "BOE-B-2026-34518",
-   "fecha": "2026-10-23",
-   "fuente": "BOE",
-   "organismo": "",
-   "seccion": "V. Anuncios. - B. Otros anuncios oficiales",
-   "epigrafe": "",
-   "titulo": "Resolución de 19 de octubre de 2026, del Instituto Tecnológico Agrario de Castilla y León, por la que se da continuidad al procedimiento y se hace pública la solicitud de registro de la Denominación de Origen Protegida (DOP) «Sierra de la Culebra».",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-34518",
-   "pdf": "https://www.boe.es/boe/dias/2026/10/23/pdfs/BOE-B-2026-34518.pdf",
-   "ambito": "region",
-   "categorias": [
-    "rural"
-   ],
-   "puntos": 17,
-   "tipo": "otro",
-   "titulo_natural": "Se da continuidad al procedimiento y se hace pública la solicitud de registro de la Denominación de Origen Protegida (DOP) «Sierra de la Culebra»",
-   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [
-    "propietarios y vecinos de la zona"
-   ],
-   "plazo": "dos meses desde la publicación",
    "importe": null
   },
   {
