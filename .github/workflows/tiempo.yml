@@ -24,4 +24,4 @@ jobs:
           git config user.name "Web de Rebolledo"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add tiempo/tiempo.json
-          git diff --cached --quiet || (git commit -m "Tiempo: actualización" && git pull --rebase origin main && git push)
+          git diff --cached --quiet || (git commit -m "Tiempo: actualización" && git pull --rebase --autostash origin main && git push)
