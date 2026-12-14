@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-13 23:14",
+ "actualizado": "2026-12-14 21:19",
  "estado_fuentes": {
-  "boe": "ok (375 anuncios leídos)",
-  "bocyl": "ok (43 anuncios leídos)",
+  "boe": "ok (462 anuncios leídos)",
+  "bocyl": "ok (47 anuncios leídos)",
   "bopbu": "pendiente: Su servidor solo admite una versión antigua de TLS; falta decidir cómo leerlo sin rebajar la seguridad.",
   "Agronews Castilla y León": "ok (20 noticias leídas)"
  },
- "total": 18,
+ "total": 22,
  "aviso": "Resumen automático hecho por un programa, sin inteligencia artificial. Lo que vale es el texto oficial del enlace.",
  "items": [
   {
@@ -34,6 +34,30 @@
    ],
    "plazo": null,
    "importe": "1.500.000 €"
+  },
+  {
+   "id": "BOCYL-f9c2921f8f5f",
+   "fecha": "2026-12-14",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 2 de diciembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Burgos, por la que se otorga autorización administrativa previa y autorización administrativa de construcción a la instalación de almacenamiento de energía eléctrica denominada «BESS Ambélica» de 4,35 MW de potencia de almacenamiento, como hibridación de la planta solar fotovoltaica existente denominada «PFV Ambélica» de 4,48 MW de potencia, en el término municipal de Melgar de Fernamental (Burgos). Expte.: FVH701.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-34.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-34.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "energia"
+   ],
+   "puntos": 35,
+   "tipo": "ambiental",
+   "titulo_natural": "Se otorga autorización administrativa previa y autorización administrativa de construcción a la instalación de almacenamiento de energía eléctrica denominada «BESS Ambélica» de 4,35 MW de potencia de almacenamiento, como hibridaci…",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Afecta al entorno: conviene leer qué se va a hacer, dónde y si se puede alegar.",
+   "a_quien": [
+    "propietarios y vecinos de la zona"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
   },
   {
    "id": "BOCYL-a69a1a349adc",
@@ -130,6 +154,30 @@
     "propietarios y vecinos de la zona"
    ],
    "plazo": "UN MES desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-6e23557bf0fc",
+   "fecha": "2026-12-14",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ACUERDO 164/2026, de 10 de diciembre, de la Junta de Castilla y León, por el que se autoriza a la Universidad de Valladolid el cambio de denominación de la «Escuela Técnica Superior de Ingenieros de Telecomunicación» por «Escuela Técnica Superior de Ingeniería de Telecomunicación».",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-26.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-26.pdf",
+   "ambito": "region",
+   "categorias": [
+    "comunicaciones",
+    "empleo",
+    "educacion"
+   ],
+   "puntos": 30,
+   "tipo": "otro",
+   "titulo_natural": "Se autoriza a la Universidad de Valladolid el cambio de denominación de la «Escuela Técnica Superior de Ingenieros de Telecomunicación» por «Escuela Técnica Superior de Ingeniería de Telecomunicación»",
+   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [],
+   "plazo": "un mes desde la publicación",
    "importe": null
   },
   {
@@ -256,6 +304,32 @@
    "importe": "10.000,00 €"
   },
   {
+   "id": "BOCYL-8e3d55eea9c7",
+   "fecha": "2026-12-14",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "DECRETO 28/2026, de 10 de diciembre, por el que se regula el Registro de Explotaciones Agrarias de Castilla y León.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-2.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-2.pdf",
+   "ambito": "region",
+   "categorias": [
+    "rural",
+    "cultura"
+   ],
+   "puntos": 25,
+   "tipo": "otro",
+   "titulo_natural": "Se regula el Registro de Explotaciones Agrarias de Castilla y León",
+   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "agricultores y ganaderos",
+    "personas emprendedoras, autónomas y pymes"
+   ],
+   "plazo": null,
+   "importe": null
+  },
+  {
    "id": "RSS-080123ed67d0",
    "fecha": "2026-12-13",
    "fuente": "Agronews Castilla y León",
@@ -302,6 +376,57 @@
    "importe": null
   },
   {
+   "id": "BOE-B-2026-40880",
+   "fecha": "2026-12-14",
+   "fuente": "BOE",
+   "organismo": "",
+   "seccion": "V. Anuncios. - B. Otros anuncios oficiales",
+   "epigrafe": "",
+   "titulo": "Anuncio de la Delegación del Gobierno en Castilla y León por el que se convoca para el levantamiento de actas previas a la ocupación de bienes y derechos afectados por la instalación fotovoltaica San Lorenzo A, de 49,11 MW de potencia instalada, para su hibridación con el parque eólico existente San Lorenzo A, de 48,75 MW, y para una parte de sus infraestructuras de evacuación, en los términos municipales de Castromonte, Peñaflor de Hornija y Torrelobatón en la provincia de Valladolid.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40880",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-B-2026-40880.pdf",
+   "ambito": "region",
+   "categorias": [
+    "energia"
+   ],
+   "puntos": 21,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se convoca para el levantamiento de actas previas a la ocupación de bienes y derechos afectados por la instalación fotovoltaica San Lorenzo A, de 49,11 MW de potencia instalada, para su hibridación con el parque eólico existente S…",
+   "resumen": "Es de ámbito Castilla y León. Proyecto: instalación fotovoltaica en la zona de Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "ayuntamientos y entidades locales",
+    "propietarios y vecinos de la zona"
+   ],
+   "plazo": null,
+   "importe": null
+  },
+  {
+   "id": "BOCYL-70ac731d3df1",
+   "fecha": "2026-12-14",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ORDEN IEM/1374/2026, de 3 de diciembre, por la que se convoca, para el año 2026, concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales por alumnos de centros educativos no universitarios de la Comunidad de Castilla y León.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-23.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-23.pdf",
+   "ambito": "region",
+   "categorias": [
+    "empleo",
+    "educacion"
+   ],
+   "puntos": 21,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se convoca para el año 2026, concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales por alumnos de centros educativos no universitarios de la Comunidad de Castilla y León",
+   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "propietarios y vecinos de la zona",
+    "quien quiera estudiar o formarse"
+   ],
+   "plazo": "diez días desde la publicación",
+   "importe": null
+  },
+  {
    "id": "BOE-B-2026-40541",
    "fecha": "2026-12-11",
    "fuente": "BOE",
@@ -327,27 +452,27 @@
    "importe": null
   },
   {
-   "id": "BOE-A-2026-22616",
-   "fecha": "2026-10-29",
-   "fuente": "BOE",
-   "organismo": "Subvenciones",
-   "seccion": "I. Disposiciones generales",
-   "epigrafe": "Subvenciones",
-   "titulo": "Real Decreto 927/2026, de 28 de octubre, por el que se regula la concesión directa de determinadas subvenciones en el ámbito de la transición ecológica y el reto demográfico para el ejercicio presupuestario 2026.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22616",
-   "pdf": "https://www.boe.es/boe/dias/2026/10/29/pdfs/BOE-A-2026-22616.pdf",
-   "ambito": "nacional",
+   "id": "BOCYL-d360c05b5591",
+   "fecha": "2026-12-14",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ACUERDO 165/2026, de 10 de diciembre, de la Junta de Castilla y León, por el que se declara proyecto industrial prioritario el Plan Industrial de Renault España, S.A. para la fabricación de nuevos vehículos y el montaje de baterías en sus plantas de Valladolid y Palencia durante 2026-2030.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-27.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-27.pdf",
+   "ambito": "region",
    "categorias": [
-    "ayudas",
-    "rural"
+    "empleo",
+    "educacion"
    ],
-   "puntos": 21,
-   "tipo": "concesion",
-   "titulo_natural": "Se regula la concesión directa de determinadas subvenciones en el ámbito de la transición ecológica y el reto demográfico para el ejercicio presupuestario 2026",
-   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "puntos": 20,
+   "tipo": "otro",
+   "titulo_natural": "Se declara proyecto industrial prioritario el Plan Industrial de Renault España, S.A. para la fabricación de nuevos vehículos y el montaje de baterías en sus plantas de Valladolid y Palencia durante 2026-2030",
+   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
    "a_quien": [
-    "agricultores y ganaderos",
-    "ayuntamientos y entidades locales"
+    "personas emprendedoras, autónomas y pymes",
+    "propietarios y vecinos de la zona"
    ],
    "plazo": null,
    "importe": null
@@ -422,30 +547,6 @@
    "a_quien": [],
    "plazo": null,
    "importe": "220.847,33 €"
-  },
-  {
-   "id": "BOE-B-2026-35369",
-   "fecha": "2026-10-29",
-   "fuente": "BOE",
-   "organismo": "",
-   "seccion": "V. Anuncios. - B. Otros anuncios oficiales",
-   "epigrafe": "",
-   "titulo": "Anuncio de la Demarcación de Carreteras del Estado en Castilla y León Occidental sobre Resolución del Ministerio de Transportes y Movilidad Sostenible por la que se aprueba el expediente de Información Pública y definitivamente el Proyecto de \"Trazado Autovía A-60, Valladolid – León. Tramo: Villanubla – La Mudarra\". Provincia De Valladolid. Clave 12-VA-4200.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-35369",
-   "pdf": "https://www.boe.es/boe/dias/2026/10/29/pdfs/BOE-B-2026-35369.pdf",
-   "ambito": "region",
-   "categorias": [
-    "transporte"
-   ],
-   "puntos": 16,
-   "tipo": "informacion",
-   "titulo_natural": "Se aprueba el expediente de Información Pública y definitivamente el Proyecto de \"Trazado Autovía A-60, Valladolid – León. Tramo: Villanubla – La Mudarra\". Provincia De Valladolid. Clave 12-VA-4200",
-   "resumen": "Es de ámbito Castilla y León. Cualquiera puede consultar el proyecto y presentar alegaciones dentro del plazo que marca el anuncio.",
-   "a_quien": [
-    "propietarios y vecinos de la zona"
-   ],
-   "plazo": "un (1) mes desde la publicación",
-   "importe": null
   }
  ]
 }
