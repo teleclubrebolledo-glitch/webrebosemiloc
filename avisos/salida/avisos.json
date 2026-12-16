@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-14 21:19",
+ "actualizado": "2026-12-16 00:35",
  "estado_fuentes": {
-  "boe": "ok (462 anuncios leídos)",
-  "bocyl": "ok (47 anuncios leídos)",
+  "boe": "ok (610 anuncios leídos)",
+  "bocyl": "ok (43 anuncios leídos)",
   "bopbu": "pendiente: Su servidor solo admite una versión antigua de TLS; falta decidir cómo leerlo sin rebajar la seguridad.",
   "Agronews Castilla y León": "ok (20 noticias leídas)"
  },
- "total": 22,
+ "total": 24,
  "aviso": "Resumen automático hecho por un programa, sin inteligencia artificial. Lo que vale es el texto oficial del enlace.",
  "items": [
   {
@@ -34,6 +34,31 @@
    ],
    "plazo": null,
    "importe": "1.500.000 €"
+  },
+  {
+   "id": "BOCYL-8ce4b773d4d3",
+   "fecha": "2026-12-15",
+   "fuente": "BOCYL",
+   "organismo": "AYUNTAMIENTO DE VILLALBA DE DUERO (BURGOS)",
+   "seccion": "III. ADMINISTRACIÓN LOCAL",
+   "epigrafe": "",
+   "titulo": "INFORMACIÓN pública relativa a la solicitud de autorización de uso excepcional de suelo rústico, promovida por «Excelvid, S.L.», para la implantación de un establecimiento en modalidad de camping de turismo sostenible y educación ambiental vinculado a la producción de vino en las parcelas 147, 148, 149, 150 y 153 del polígono 7, en el término municipal de Villalba de Duero (Burgos). Expte.: 122/2025.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-35.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-35.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "educacion",
+    "turismo"
+   ],
+   "puntos": 36,
+   "tipo": "informacion",
+   "titulo_natural": "INFORMACIÓN pública relativa a la solicitud de autorización de uso excepcional de suelo rústico, promovida por «Excelvid, S.L.», para la implantación de un establecimiento en modalidad de camping de turismo sostenible y educación…",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Cualquiera puede consultar el proyecto y presentar alegaciones dentro del plazo que marca el anuncio.",
+   "a_quien": [
+    "cualquier persona o entidad interesada (se puede alegar)"
+   ],
+   "plazo": null,
+   "importe": null
   },
   {
    "id": "BOCYL-f9c2921f8f5f",
@@ -350,6 +375,29 @@
    "resumen": "Es de ámbito Castilla y León. Noticia de un medio: el enlace lleva a la información completa.",
    "a_quien": [],
    "plazo": null,
+   "importe": null
+  },
+  {
+   "id": "BOCYL-f14cb584cc7a",
+   "fecha": "2026-12-15",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 10 de diciembre de 2026, de la Dirección General de Deportes, por la que se aprueba la relación de deportistas integrantes del Centro de Tecnificación Deportiva de Balonmano de Castilla y León.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-27.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-27.pdf",
+   "ambito": "region",
+   "categorias": [
+    "cultura",
+    "turismo"
+   ],
+   "puntos": 22,
+   "tipo": "otro",
+   "titulo_natural": "Se aprueba la relación de deportistas integrantes del Centro de Tecnificación Deportiva de Balonmano de Castilla y León",
+   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [],
+   "plazo": "un mes desde la publicación",
    "importe": null
   },
   {
