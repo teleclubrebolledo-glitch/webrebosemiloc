@@ -1,14 +1,39 @@
 {
- "actualizado": "2026-12-16 00:35",
+ "actualizado": "2026-12-16 15:30",
  "estado_fuentes": {
-  "boe": "ok (610 anuncios leídos)",
-  "bocyl": "ok (43 anuncios leídos)",
+  "boe": "ok (770 anuncios leídos)",
+  "bocyl": "ok (33 anuncios leídos)",
   "bopbu": "pendiente: Su servidor solo admite una versión antigua de TLS; falta decidir cómo leerlo sin rebajar la seguridad.",
   "Agronews Castilla y León": "ok (20 noticias leídas)"
  },
- "total": 24,
+ "total": 34,
  "aviso": "Resumen automático hecho por un programa, sin inteligencia artificial. Lo que vale es el texto oficial del enlace.",
  "items": [
+  {
+   "id": "BOCYL-c21a99030c2a",
+   "fecha": "2026-12-16",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE BURGOS",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "CORRECCIÓN de errores del extracto de la convocatoria de 9 de diciembre de 2025, del Vicerrectorado de Estudiantes de la Universidad de Burgos, por la que se convoca la XI Liga de Debate Universitaria (curso 2025/2026).",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-16.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-16.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "ayudas",
+    "educacion"
+   ],
+   "puntos": 40,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se convoca la XI Liga de Debate Universitaria (curso 2025/2026)",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "quien quiera estudiar o formarse"
+   ],
+   "plazo": null,
+   "importe": null
+  },
   {
    "id": "BOCYL-4a991be19d66",
    "fecha": "2026-11-04",
@@ -34,6 +59,32 @@
    ],
    "plazo": null,
    "importe": "1.500.000 €"
+  },
+  {
+   "id": "BOCYL-328752a37b33",
+   "fecha": "2026-12-16",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "CORRECCIÓN de errores de la Orden AGR/1349/2026, de 3 de diciembre, por la que se dispone la concesión directa de subvenciones a titulares de explotaciones agrícolas de cultivo de cereal para compensar el incremento de costes del gasóleo agrícola ocasionado por la crisis de Oriente Próximo en la Comunidad de Castilla y León.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-18.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-18.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 37,
+   "tipo": "concesion",
+   "titulo_natural": "Se dispone la concesión directa de subvenciones a titulares de explotaciones agrícolas de cultivo de cereal para compensar el incremento de costes del gasóleo agrícola ocasionado por la crisis de Oriente Próximo en la Comunidad de…",
+   "resumen": "Es de ámbito Castilla y León. Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": null,
+   "importe": "20.775.251,72 €"
   },
   {
    "id": "BOCYL-8ce4b773d4d3",
@@ -232,6 +283,154 @@
    "importe": null
   },
   {
+   "id": "BOCYL-c35163a11a26",
+   "fecha": "2026-12-16",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 30 de octubre de 2026, por la que se concede el pago de las solicitudes 2025 de la ayuda a zonas con limitaciones, pago 7/2025, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común del Reino de España para el período 2023-2027, convocada por la Orden de 27 de enero de 2025, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 810706.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-19.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-19.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 30 de octubre de 2026, por la que se concede el pago de las solicitudes 2025 de la ayuda a zonas con limitaciones, pago 7/2025, ayuda cofinanci…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-309326a02cb3",
+   "fecha": "2026-12-16",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE BURGOS",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 14 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se nombra funcionario de cuerpos docentes universitarios.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-1.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-1.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "educacion"
+   ],
+   "puntos": 28,
+   "tipo": "otro",
+   "titulo_natural": "Se nombra funcionario de cuerpos docentes universitarios",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "personas emprendedoras, autónomas y pymes",
+    "propietarios y vecinos de la zona"
+   ],
+   "plazo": "dos meses desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-fbf3f861eba7",
+   "fecha": "2026-12-16",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE BURGOS",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 14 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se nombra funcionario de cuerpos docentes universitarios.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-2.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-2.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "educacion"
+   ],
+   "puntos": 28,
+   "tipo": "otro",
+   "titulo_natural": "Se nombra funcionario de cuerpos docentes universitarios",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "personas emprendedoras, autónomas y pymes",
+    "propietarios y vecinos de la zona"
+   ],
+   "plazo": "dos meses desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-1f81de32101c",
+   "fecha": "2026-12-16",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE BURGOS",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 14 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se nombra funcionario de cuerpos docentes universitarios.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-3.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-3.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "educacion"
+   ],
+   "puntos": 28,
+   "tipo": "otro",
+   "titulo_natural": "Se nombra funcionario de cuerpos docentes universitarios",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "propietarios y vecinos de la zona"
+   ],
+   "plazo": "dos meses desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-06d1a3dcd87d",
+   "fecha": "2026-12-16",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE BURGOS",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 14 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se nombra funcionario de cuerpos docentes universitarios.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-4.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-4.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "educacion"
+   ],
+   "puntos": 28,
+   "tipo": "otro",
+   "titulo_natural": "Se nombra funcionario de cuerpos docentes universitarios",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "propietarios y vecinos de la zona"
+   ],
+   "plazo": "dos meses desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-88f07a67abd8",
+   "fecha": "2026-12-16",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE BURGOS",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 14 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se nombra funcionario de cuerpos docentes universitarios.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-5.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-5.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "educacion"
+   ],
+   "puntos": 28,
+   "tipo": "otro",
+   "titulo_natural": "Se nombra funcionario de cuerpos docentes universitarios",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "propietarios y vecinos de la zona"
+   ],
+   "plazo": "dos meses desde la publicación",
+   "importe": null
+  },
+  {
    "id": "BOCYL-f0f3de122558",
    "fecha": "2026-12-11",
    "fuente": "BOCYL",
@@ -327,6 +526,31 @@
    ],
    "plazo": "un mes desde la publicación",
    "importe": "10.000,00 €"
+  },
+  {
+   "id": "BOE-B-2026-41193",
+   "fecha": "2026-12-16",
+   "fuente": "BOE",
+   "organismo": "",
+   "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+   "epigrafe": "",
+   "titulo": "Anuncio de formalización de contratos de: Dirección General de Carreteras. Objeto: 30.1119/25; AC-508/25 Coordinación en materia de seguridad y salud en las actuaciones de conservación y explotación en la Red de Carreteras del Estado en Madrid, Castilla y León Occidental, Cantabria y Castilla y León Oriental. Expediente: C30259031618.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41193",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41193.pdf",
+   "ambito": "region",
+   "categorias": [
+    "rural",
+    "transporte"
+   ],
+   "puntos": 25,
+   "tipo": "licitacion",
+   "titulo_natural": "Anuncio de formalización de contratos de: Dirección General de Carreteras. Objeto: 30.1119/25; AC-508/25 Coordinación en materia de seguridad y salud en las actuaciones de conservación y explotación en la Red de Carreteras del Est…",
+   "resumen": "Es de ámbito Castilla y León. Es una contratación pública: solo interesa a empresas que quieran presentar oferta.",
+   "a_quien": [
+    "personas emprendedoras, autónomas y pymes"
+   ],
+   "plazo": null,
+   "importe": null
   },
   {
    "id": "BOCYL-8e3d55eea9c7",
@@ -572,6 +796,28 @@
     "asociaciones y entidades sin ánimo de lucro"
    ],
    "plazo": null,
+   "importe": null
+  },
+  {
+   "id": "BOE-A-2026-26414",
+   "fecha": "2026-12-16",
+   "fuente": "BOE",
+   "organismo": "Comunidad de Castilla y León. Convenio",
+   "seccion": "III. Otras disposiciones",
+   "epigrafe": "Comunidad de Castilla y León. Convenio",
+   "titulo": "Resolución de 10 de diciembre de 2026, de la Secretaría de Estado de Turismo, por la que se publica la segunda Adenda de prórroga y modificación del Convenio con la Junta de Castilla y León y la Diputación de León, para la ejecución del Plan de Sostenibilidad Turística en la montaña de Riaño.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26414",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-A-2026-26414.pdf",
+   "ambito": "region",
+   "categorias": [
+    "turismo"
+   ],
+   "puntos": 16,
+   "tipo": "otro",
+   "titulo_natural": "Se publica la segunda Adenda de prórroga y modificación del Convenio con la Junta de Castilla y León y la Diputación de León, para la ejecución del Plan de Sostenibilidad Turística en la montaña de Riaño",
+   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [],
+   "plazo": "cinco días hábiles desde la publicación; hasta el 12 de diciembre de 2024",
    "importe": null
   },
   {
