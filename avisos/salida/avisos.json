@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-19 10:12",
+ "actualizado": "2026-12-20 10:16",
  "estado_fuentes": {
-  "boe": "ok (675 anuncios leídos)",
+  "boe": "ok (443 anuncios leídos)",
   "bocyl": "ok (37 anuncios leídos)",
   "bopbu": "pendiente: Su servidor solo admite una versión antigua de TLS; falta decidir cómo leerlo sin rebajar la seguridad.",
   "Agronews Castilla y León": "ok (20 noticias leídas)"
  },
- "total": 44,
+ "total": 38,
  "aviso": "Resumen automático hecho por un programa, sin inteligencia artificial. Lo que vale es el texto oficial del enlace.",
  "items": [
   {
@@ -33,32 +33,6 @@
    ],
    "plazo": null,
    "importe": null
-  },
-  {
-   "id": "BOCYL-4a991be19d66",
-   "fecha": "2026-11-04",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "EXTRACTO de la Orden de 29 de octubre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental, por la que se convocan, para el año 2026, subvenciones a las organizaciones profesionales agrarias más representativas en la Comunidad de Castilla y León.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/11/04/pdf/BOCYL-D-04112026-213-13.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/11/04/pdf/BOCYL-D-04112026-213-13.pdf",
-   "ambito": "region",
-   "categorias": [
-    "ayudas",
-    "rural",
-    "cultura"
-   ],
-   "puntos": 38,
-   "tipo": "convocatoria",
-   "titulo_natural": "Se convocan para el año 2026, subvenciones a las organizaciones profesionales agrarias más representativas en la Comunidad de Castilla y León",
-   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
-   "a_quien": [
-    "agricultores y ganaderos"
-   ],
-   "plazo": null,
-   "importe": "1.500.000 €"
   },
   {
    "id": "BOCYL-328752a37b33",
@@ -160,78 +134,6 @@
    ],
    "plazo": "un mes desde la publicación",
    "importe": null
-  },
-  {
-   "id": "BOCYL-a69a1a349adc",
-   "fecha": "2026-11-04",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "INFORMACIÓN pública relativa a la solicitud de autorización administrativa previa y evaluación de impacto ambiental de la instalación de energía eléctrica, por tecnología eólica en régimen de autoconsumo con excedentes, denominada parque eólico «Lindero» y sus instalaciones eléctricas asociadas, en los términos municipales de Cayuela, Arcos de la Llana, Villariezo, Cogollos, Estepar, Villangómez, Albillos, Buniel, Villalbilla de Burgos, San Mamés de Burgos (Burgos). Expte.: PE/BU/002/2024.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/11/04/pdf/BOCYL-D-04112026-213-27.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/11/04/pdf/BOCYL-D-04112026-213-27.pdf",
-   "ambito": "provincia",
-   "categorias": [
-    "energia"
-   ],
-   "puntos": 35,
-   "tipo": "informacion",
-   "titulo_natural": "Sale a información pública un proyecto de parque eólico «Lindero» en la zona de Cayuela",
-   "resumen": "Afecta a la comarca o a la provincia de Burgos. Proyecto: parque eólico en la zona de Cayuela. Cualquiera puede consultar el proyecto y presentar alegaciones dentro del plazo que marca el anuncio.",
-   "a_quien": [
-    "cualquier persona o entidad interesada (se puede alegar)"
-   ],
-   "plazo": "treinta días hábiles desde la publicación",
-   "importe": "37.059.935,57 €"
-  },
-  {
-   "id": "BOCYL-5f3b612d80df",
-   "fecha": "2026-11-04",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "INFORMACIÓN pública relativa a la solicitud de autorización administrativa previa y evaluación de impacto ambiental de la instalación de producción de energía eléctrica, mediante tecnología eólica en régimen de autoconsumo con excedentes, denominada parque eólico «Castoreño» y sus instalaciones eléctricas asociadas, en los términos municipales de Melgar de Fernamental y Padilla de Abajo (Burgos), promovido por «Castoreño Wind, S.L.». Expte.: PE/BU/001/2025.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/11/04/pdf/BOCYL-D-04112026-213-28.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/11/04/pdf/BOCYL-D-04112026-213-28.pdf",
-   "ambito": "provincia",
-   "categorias": [
-    "energia"
-   ],
-   "puntos": 35,
-   "tipo": "informacion",
-   "titulo_natural": "Sale a información pública un proyecto de parque eólico «Castoreño» en la zona de Melgar de Fernamental y Padilla de Abajo",
-   "resumen": "Afecta a la comarca o a la provincia de Burgos. Proyecto: parque eólico en la zona de Melgar de Fernamental y Padilla de Abajo. Cualquiera puede consultar el proyecto y presentar alegaciones dentro del plazo que marca el anuncio.",
-   "a_quien": [
-    "cualquier persona o entidad interesada (se puede alegar)"
-   ],
-   "plazo": "treinta días hábiles desde la publicación",
-   "importe": "29.164.124,42 €"
-  },
-  {
-   "id": "BOCYL-9c2062c0ea94",
-   "fecha": "2026-11-04",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "INFORMACIÓN pública relativa a la solicitud de autorización administrativa previa y evaluación de impacto ambiental de la línea eléctrica de alta tensión de 400 kV y sus subestaciones eléctricas, desde la instalación de «Armonia Green Burgos» hasta la subestación «Cotorros 400 kV», en los términos municipales del Melgar de Fernamental, Padilla de Abajo, Padilla de Arriba, Grijalba, Villasandino, Sasamón, Isar, Las Quintanillas, Hornillos de Camino, Rabe de las Calzadas, Estepar, Frandovinez, Cavia, Buniel, San Mamés de Burgos y Villalbilla de Burgos (Burgos), promovido por «Armonia Green Burgos, S.L.».",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/11/04/pdf/BOCYL-D-04112026-213-29.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/11/04/pdf/BOCYL-D-04112026-213-29.pdf",
-   "ambito": "provincia",
-   "categorias": [
-    "energia"
-   ],
-   "puntos": 35,
-   "tipo": "informacion",
-   "titulo_natural": "Sale a información pública un proyecto de línea eléctrica de alta tensión de 400 kv y sus subestaciones eléctricas en la zona de Burgos",
-   "resumen": "Afecta a la comarca o a la provincia de Burgos. Proyecto: línea eléctrica de alta tensión de 400 kv y sus subestaciones eléctricas en la zona de Burgos. Cualquiera puede consultar el proyecto y presentar alegaciones dentro del plazo que marca el anuncio.",
-   "a_quien": [
-    "cualquier persona o entidad interesada (se puede alegar)"
-   ],
-   "plazo": "treinta días hábiles desde la publicación",
-   "importe": "69.287.658,56 €"
   },
   {
    "id": "BOCYL-c79e8317ae87",
@@ -993,29 +895,6 @@
    "importe": null
   },
   {
-   "id": "BOCYL-6a3fa272663a",
-   "fecha": "2026-11-04",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "ORDEN IEM/1154/2026, de 30 de octubre, por la que se establece el calendario de domingos y días festivos de apertura autorizada para los establecimientos comerciales en la Comunidad de Castilla y León durante el año 2027.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/11/04/pdf/BOCYL-D-04112026-213-14.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/11/04/pdf/BOCYL-D-04112026-213-14.pdf",
-   "ambito": "region",
-   "categorias": [
-    "empleo",
-    "educacion"
-   ],
-   "puntos": 20,
-   "tipo": "otro",
-   "titulo_natural": "Se establece el calendario de domingos y días festivos de apertura autorizada para los establecimientos comerciales en la Comunidad de Castilla y León durante el año 2027",
-   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [],
-   "plazo": "un mes desde la publicación",
-   "importe": null
-  },
-  {
    "id": "BOCYL-f84463dd9282",
    "fecha": "2026-12-17",
    "fuente": "BOCYL",
@@ -1060,28 +939,6 @@
    "a_quien": [],
    "plazo": "cinco días hábiles desde la publicación; hasta el 12 de diciembre de 2024",
    "importe": null
-  },
-  {
-   "id": "BOCYL-5edaf5b7a73f",
-   "fecha": "2026-11-04",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE DESREGULACIÓN, FAMILIA Y AYUDAS SOCIALES",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "EXTRACTO de la Orden de 29 de octubre de 2026, de la Consejería de Desregulación, Familia y Ayudas Sociales, por la que se convocan subvenciones, cofinanciadas por el Fondo Social Europeo Plus (FSE+), para el desarrollo del Programa de digitalización para jóvenes residentes en Castilla y León.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/11/04/pdf/BOCYL-D-04112026-213-12.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/11/04/pdf/BOCYL-D-04112026-213-12.pdf",
-   "ambito": "region",
-   "categorias": [
-    "ayudas"
-   ],
-   "puntos": 16,
-   "tipo": "convocatoria",
-   "titulo_natural": "Se convocan subvenciones, cofinanciadas por el Fondo Social Europeo Plus (FSE+), para el desarrollo del Programa de digitalización para jóvenes residentes en Castilla y León",
-   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
-   "a_quien": [],
-   "plazo": null,
-   "importe": "220.847,33 €"
   }
  ]
 }
