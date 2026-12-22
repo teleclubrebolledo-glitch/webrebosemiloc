@@ -1,1 +1,1 @@
-{"actualizado": "2026-12-22 06:31", "fuente": "Open-Meteo.com (CC BY 4.0)", "ahora": {"codigo": 2, "temp": 2, "dia": false, "lluvia": 100, "viento": 14, "racha": 50, "peligros": []}, "manana": {"codigo": 51, "tmax": 7, "tmin": 2, "lluvia": 100, "viento": 8, "racha": 38, "peligros": []}}
+{"actualizado": "2026-12-22 16:37", "fuente": "Open-Meteo.com (CC BY 4.0)", "ahora": {"codigo": 3, "temp": 4, "dia": true, "lluvia": 95, "viento": 12, "racha": 45, "peligros": []}, "manana": {"codigo": 51, "tmax": 10, "tmin": 2, "lluvia": 100, "viento": 4, "racha": 27, "peligros": []}}
