@@ -1,14 +1,39 @@
 {
- "actualizado": "2026-12-21 12:06",
+ "actualizado": "2026-12-22 12:02",
  "estado_fuentes": {
-  "boe": "ok (518 anuncios leídos)",
-  "bocyl": "ok (35 anuncios leídos)",
+  "boe": "ok (0 anuncios leídos)",
+  "bocyl": "ok (47 anuncios leídos)",
   "bopbu": "pendiente: Su servidor solo admite una versión antigua de TLS; falta decidir cómo leerlo sin rebajar la seguridad.",
-  "Agronews Castilla y León": "ok (20 noticias leídas)"
+  "Agronews Castilla y León": "sin datos hoy"
  },
- "total": 44,
+ "total": 54,
  "aviso": "Resumen automático hecho por un programa, sin inteligencia artificial. Lo que vale es el texto oficial del enlace.",
  "items": [
+  {
+   "id": "BOCYL-1e997e186d9e",
+   "fecha": "2026-12-22",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE BURGOS",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "EXTRACTO de la convocatoria de 18 de diciembre de 2026 de la Secretaría del Consejo Social de la Universidad de Burgos, por la que se convocan los XV Premios Consejo Social.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-17.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-17.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "ayudas",
+    "educacion"
+   ],
+   "puntos": 41,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se convocan los XV Premios Consejo Social",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "quien quiera estudiar o formarse"
+   ],
+   "plazo": "hasta el 29 de enero de 2027",
+   "importe": "19.000 €"
+  },
   {
    "id": "BOCYL-c21a99030c2a",
    "fecha": "2026-12-16",
@@ -84,6 +109,30 @@
    ],
    "plazo": null,
    "importe": null
+  },
+  {
+   "id": "BOCYL-a62e97037131",
+   "fecha": "2026-12-22",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "INFORMACIÓN pública relativa a la solicitud de autorización administrativa previa y evaluación de impacto ambiental del parque eólico «Vientos del Cid II» y sus infraestructuras de evacuación asociadas, en los términos municipales de Alcocero de Mola, Carrias, Bañuelos de Bureba y Briviesca (Burgos), promovido por «Ener Delta, S.L.». Expte.: PE/BU/002/2025.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-34.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-34.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "energia"
+   ],
+   "puntos": 35,
+   "tipo": "informacion",
+   "titulo_natural": "Sale a información pública un proyecto de parque eólico en la zona de Alcocero de Mola",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Proyecto: parque eólico en la zona de Alcocero de Mola. Cualquiera puede consultar el proyecto y presentar alegaciones dentro del plazo que marca el anuncio.",
+   "a_quien": [
+    "cualquier persona o entidad interesada (se puede alegar)"
+   ],
+   "plazo": "treinta días desde la publicación",
+   "importe": "38.715.730,58 €"
   },
   {
    "id": "BOCYL-0ff0133fb6d6",
@@ -235,6 +284,32 @@
    "importe": null
   },
   {
+   "id": "BOCYL-807683a7cd31",
+   "fecha": "2026-12-22",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de beneficiarios incluidos en la Resolución de 3 de diciembre de 2026, por la que se concede la ayuda asociada para los ganaderos extensivos y semiextensivos de ovino y caprino sin pastos a su disposición y que pastorean superficies de rastrojeras, barbechos y restos hortofrutícolas, regulada por la Orden de 27 de enero de 2025, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, por la que se convocan pagos directos a la agricultura y a la ganadería en el año 2025, con BDNS 810706.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-20.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-20.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 30,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se da publicidad a la relación de beneficiarios incluidos en la Resolución de 3 de diciembre de 2026, por la que se concede la ayuda asociada para los ganaderos extensivos y semiextensivos de ovino y caprino sin pastos a su dispos…",
+   "resumen": "Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "dos meses desde la publicación",
+   "importe": null
+  },
+  {
    "id": "BOE-B-2026-41801",
    "fecha": "2026-12-21",
    "fuente": "BOE",
@@ -304,6 +379,162 @@
     "agricultores y ganaderos"
    ],
    "plazo": null,
+   "importe": null
+  },
+  {
+   "id": "BOCYL-804011311e02",
+   "fecha": "2026-12-22",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 4 de diciembre de 2026, por la que se concede el pago de las solicitudes del 2026 de la intervención medioambiental y climática de cultivos minoritarios, Resolución n.º 2/2026, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común del Reino de España para el período 2023-2027, convocada por la Orden de 27 de enero de 2026, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 880793.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-21.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-21.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 4 de diciembre de 2026, por la que se concede el pago de las solicitudes del 2026 de la intervención medioambiental y climática de cultivos min…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-67d0b08b4ed5",
+   "fecha": "2026-12-22",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 4 de diciembre de 2026, por la que se concede el pago de las solicitudes 2026 de la intervención medioambiental y climática de cultivos permanentes en paisajes singulares, Resolución n.º 2/2026, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común del Reino de España para el período 2023-2027, convocada por la Orden de 27 de enero de 2026, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 880793.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-22.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-22.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 4 de diciembre de 2026, por la que se concede el pago de las solicitudes 2026 de la intervención medioambiental y climática de cultivos permane…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-a5dd19ec3ac0",
+   "fecha": "2026-12-22",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de beneficiarios incluidos en la Resolución de 9 de diciembre de 2026, por la que se concede la ayuda del régimen de pago básico, del pago a las prácticas agrícolas beneficiosas para el clima y el medio ambiente, pago verde, del pago de la ayuda del régimen de pequeños agricultores, del pago a los jóvenes agricultores, así como de la ayuda asociada a los cultivos proteicos, a los frutos de cáscara y las algarrobas, a las legumbres de calidad, al arroz y a la remolacha azucarera, convocados por la Orden de 26 de enero de 2022, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 607592.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-23.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-23.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de beneficiarios incluidos en la Resolución de 9 de diciembre de 2026, por la que se concede la ayuda del régimen de pago básico, del pago a las prácticas agrícolas beneficiosas para el clima y el me…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "dos meses desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-4e8fe08c10d8",
+   "fecha": "2026-12-22",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes del 2026 de la intervención medioambiental y climática de abonado orgánico, Resolución n.º 1/2026, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común del Reino de España para el período 2023-2027, convocada por la Orden de 27 de enero de 2026, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 880793.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-24.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-24.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes del 2026 de la intervención medioambiental y climática de abonado org…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-84808f39e0aa",
+   "fecha": "2026-12-22",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2026 de la intervención medioambiental y climática de aprovechamiento forrajero extensivo mediante pastoreo con ganado ovino y/o caprino, Resolución n.º 2/2026, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común del Reino de España para el período 2023-2027, convocada por la Orden de 27 de enero de 2026, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 880793.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-25.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-25.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2026 de la intervención medioambiental y climática de aprovechamiento…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-8ffb9d01b159",
+   "fecha": "2026-12-22",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2026 de la intervención medioambiental y climática de cultivos agroindustriales sostenibles, Resolución n.º 2/2026, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común del Reino de España para el período 2023-2027, convocada por la Orden de 27 de enero de 2026, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 880793.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-26.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-26.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2026 de la intervención medioambiental y climática de cultivos agroin…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
    "importe": null
   },
   {
@@ -382,6 +613,30 @@
     "agricultores y ganaderos"
    ],
    "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-63c3b50fd6b3",
+   "fecha": "2026-12-22",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE BURGOS",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 18 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se nombra funcionario de cuerpos docentes universitarios.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-5.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/22/pdf/BOCYL-D-22122026-245-5.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "educacion"
+   ],
+   "puntos": 28,
+   "tipo": "otro",
+   "titulo_natural": "Se nombra funcionario de cuerpos docentes universitarios",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "propietarios y vecinos de la zona"
+   ],
+   "plazo": "dos meses desde la publicación",
    "importe": null
   },
   {
