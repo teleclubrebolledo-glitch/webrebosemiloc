@@ -1,14 +1,39 @@
 {
- "actualizado": "2026-12-22 12:02",
+ "actualizado": "2026-12-23 11:50",
  "estado_fuentes": {
   "boe": "ok (0 anuncios leídos)",
-  "bocyl": "ok (47 anuncios leídos)",
+  "bocyl": "ok (22 anuncios leídos)",
   "bopbu": "pendiente: Su servidor solo admite una versión antigua de TLS; falta decidir cómo leerlo sin rebajar la seguridad.",
   "Agronews Castilla y León": "sin datos hoy"
  },
- "total": 54,
+ "total": 56,
  "aviso": "Resumen automático hecho por un programa, sin inteligencia artificial. Lo que vale es el texto oficial del enlace.",
  "items": [
+  {
+   "id": "BOCYL-41546e12799f",
+   "fecha": "2026-12-23",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE BURGOS",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "EXTRACTO de la convocatoria de 18 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se convoca selección de estudiantado para la Escuela de Prácticas de la Universidad de Burgos (año 2027).",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-2.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-2.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "ayudas",
+    "educacion"
+   ],
+   "puntos": 41,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se convoca selección de estudiantado para la Escuela de Prácticas de la Universidad de Burgos (año 2027)",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "quien quiera estudiar o formarse"
+   ],
+   "plazo": "hasta el 22 de enero de 2027",
+   "importe": "13.320,00 €"
+  },
   {
    "id": "BOCYL-1e997e186d9e",
    "fecha": "2026-12-22",
@@ -975,6 +1000,31 @@
    ],
    "plazo": "un mes desde la publicación",
    "importe": "10.000,00 €"
+  },
+  {
+   "id": "BOCYL-1978f0af0cd9",
+   "fecha": "2026-12-23",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA,MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 18 de diciembre de 2026, del Director General del Instituto Tecnológico Agrario de Castilla y León, por la que se adopta y hace pública la decisión favorable a la solicitud de modificación normal del pliego de condiciones de la Denominación de Origen Protegida «Valles de Benavente».",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-7.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-7.pdf",
+   "ambito": "region",
+   "categorias": [
+    "rural",
+    "cultura"
+   ],
+   "puntos": 25,
+   "tipo": "otro",
+   "titulo_natural": "Se adopta y hace pública la decisión favorable a la solicitud de modificación normal del pliego de condiciones de la Denominación de Origen Protegida «Valles de Benavente»",
+   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
   },
   {
    "id": "BOE-B-2026-41193",
