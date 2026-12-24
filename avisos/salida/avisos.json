@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-23 11:50",
+ "actualizado": "2026-12-24 11:47",
  "estado_fuentes": {
-  "boe": "ok (0 anuncios leídos)",
-  "bocyl": "ok (22 anuncios leídos)",
+  "boe": "ok (883 anuncios leídos)",
+  "bocyl": "ok (28 anuncios leídos)",
   "bopbu": "pendiente: Su servidor solo admite una versión antigua de TLS; falta decidir cómo leerlo sin rebajar la seguridad.",
-  "Agronews Castilla y León": "sin datos hoy"
+  "Agronews Castilla y León": "ok (20 noticias leídas)"
  },
- "total": 56,
+ "total": 60,
  "aviso": "Resumen automático hecho por un programa, sin inteligencia artificial. Lo que vale es el texto oficial del enlace.",
  "items": [
   {
@@ -109,6 +109,82 @@
    ],
    "plazo": null,
    "importe": "20.775.251,72 €"
+  },
+  {
+   "id": "BOE-A-2026-27043",
+   "fecha": "2026-12-24",
+   "fuente": "BOE",
+   "organismo": "Impugnación de disposiciones autonómicas",
+   "seccion": "I. Disposiciones generales",
+   "epigrafe": "Impugnación de disposiciones autonómicas",
+   "titulo": "Impugnación de disposiciones autonómicas (título V LOTC) n.º 8599-2026, en relación con el apartado 4.10, exceptuando el inciso «no podrán destinarse los fondos públicos concedidos al amparo de esta convocatoria a actuaciones que impliquen (...) propaganda partidista», de la Orden de 7 de octubre de 2026, de la Consejería de Cultura, Turismo y Deporte de la Junta de Castilla y León, por la que se convocan subvenciones, correspondientes al año 2026, destinadas a financiar la realización de cortometrajes; y en relación con el apartado 4.10, exceptuando el inciso «no podrán destinarse los fondos públicos concedidos al amparo de esta convocatoria a actuaciones que impliquen (...) propaganda partidista», de la Orden de 7 de octubre de 2026, de la Consejería de Cultura, Turismo y Deporte de la Junta de Castilla y León, por la que se convocan subvenciones, correspondientes al año 2026, destinadas a financiar la preproducción, producción y distribución de largometrajes, documentales y de ficción, y pilotos de series de animación y de televisión.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27043",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-A-2026-27043.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "cultura",
+    "turismo"
+   ],
+   "puntos": 36,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se convocan subvenciones, correspondientes al año 2026, destinadas a financiar la realización de cortometrajes; y en relación con el apartado 4.10, exceptuando el inciso «no podrán destinarse los fondos públicos concedidos al ampa…",
+   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [],
+   "plazo": null,
+   "importe": null
+  },
+  {
+   "id": "BOCYL-3c5604cd70f5",
+   "fecha": "2026-12-24",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 17 de diciembre de 2026, de la Delegación Territorial de Ávila, por la que se resuelve la convocatoria de subvenciones destinadas a entidades locales con una población inferior a 20.000 habitantes, para financiar actuaciones en bienes inmuebles integrantes del Patrimonio Cultural de Castilla y León, para el año 2026.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-12.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-12.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "cultura",
+    "turismo"
+   ],
+   "puntos": 36,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se resuelve la convocatoria de subvenciones destinadas a entidades locales con una población inferior a 20.000 habitantes, para financiar actuaciones en bienes inmuebles integrantes del Patrimonio Cultural de Castilla y León, para…",
+   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "ayuntamientos y entidades locales"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": "51.574,06 €"
+  },
+  {
+   "id": "BOCYL-0ede23f79c62",
+   "fecha": "2026-12-24",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 16 de diciembre de 2026, de la Delegación Territorial de Segovia, por la que se resuelve la convocatoria de subvenciones destinadas a entidades locales con una población inferior a 20.000 habitantes, para financiar actuaciones en bienes inmuebles integrantes del Patrimonio Cultural de Castilla y León, para el año 2026.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-14.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-14.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "cultura",
+    "turismo"
+   ],
+   "puntos": 36,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se resuelve la convocatoria de subvenciones destinadas a entidades locales con una población inferior a 20.000 habitantes, para financiar actuaciones en bienes inmuebles integrantes del Patrimonio Cultural de Castilla y León, para…",
+   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "ayuntamientos y entidades locales"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": "15.653,22 €"
   },
   {
    "id": "BOCYL-8ce4b773d4d3",
@@ -407,6 +483,31 @@
    "importe": null
   },
   {
+   "id": "BOE-B-2026-42136",
+   "fecha": "2026-12-23",
+   "fuente": "BOE",
+   "organismo": "",
+   "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+   "epigrafe": "",
+   "titulo": "Anuncio de formalización de contratos de: Gerencia de la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, M.P. Objeto: Suministro de materias primas para la alimentación de los internos de los centros penitenciarios de: Burgos, El Dueso, Logroño, Pamplona y Soria. Expediente: 2026/00023.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42136",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42136.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "empleo"
+   ],
+   "puntos": 29,
+   "tipo": "licitacion",
+   "titulo_natural": "Anuncio de formalización de contratos de: Gerencia de la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, M.P. Objeto: Suministro de materias primas para la alimentación de los internos de los c…",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Es una contratación pública: solo interesa a empresas que quieran presentar oferta.",
+   "a_quien": [
+    "agricultores y ganaderos",
+    "personas emprendedoras, autónomas y pymes"
+   ],
+   "plazo": null,
+   "importe": null
+  },
+  {
    "id": "BOCYL-804011311e02",
    "fecha": "2026-12-22",
    "fuente": "BOCYL",
@@ -638,6 +739,78 @@
     "agricultores y ganaderos"
    ],
    "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-ab7b7597f63d",
+   "fecha": "2026-12-24",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE BURGOS",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 21 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se nombra funcionaria de cuerpos docentes universitarios.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-1.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-1.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "educacion"
+   ],
+   "puntos": 28,
+   "tipo": "otro",
+   "titulo_natural": "Se nombra funcionaria de cuerpos docentes universitarios",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "propietarios y vecinos de la zona"
+   ],
+   "plazo": "dos meses desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-7beabfab3e74",
+   "fecha": "2026-12-24",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE BURGOS",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 21 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se nombra funcionaria de cuerpos docentes universitarios.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-2.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-2.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "educacion"
+   ],
+   "puntos": 28,
+   "tipo": "otro",
+   "titulo_natural": "Se nombra funcionaria de cuerpos docentes universitarios",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "propietarios y vecinos de la zona"
+   ],
+   "plazo": "dos meses desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOE-B-2026-42159",
+   "fecha": "2026-12-23",
+   "fuente": "BOE",
+   "organismo": "",
+   "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+   "epigrafe": "",
+   "titulo": "Anuncio de formalización de contratos de: TGSS-Dirección provincial de Burgos. Objeto: Servicio integral de vigilancia y mantenimiento de los sistemas de alarma de los centros de trabajo e inmuebles patrimoniales de la TGSS en Burgos capital y provincia, durante el período 01/01/2027 a 31/12/2027. Expediente: 2026/090080.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42159",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42159.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "empleo"
+   ],
+   "puntos": 28,
+   "tipo": "licitacion",
+   "titulo_natural": "Anuncio de formalización de contratos de: TGSS-Dirección provincial de Burgos. Objeto: Servicio integral de vigilancia y mantenimiento de los sistemas de alarma de los centros de trabajo e inmuebles patrimoniales de la TGSS en Bur…",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Es una contratación pública: solo interesa a empresas que quieran presentar oferta.",
+   "a_quien": [
+    "personas emprendedoras, autónomas y pymes"
+   ],
+   "plazo": "quince días hábiles desde la publicación",
    "importe": null
   },
   {
@@ -1196,6 +1369,31 @@
    "importe": null
   },
   {
+   "id": "BOE-B-2026-42323",
+   "fecha": "2026-12-24",
+   "fuente": "BOE",
+   "organismo": "",
+   "seccion": "V. Anuncios. - B. Otros anuncios oficiales",
+   "epigrafe": "",
+   "titulo": "Resolución de la Autoridad Portuaria de Barcelona por la que se anuncia la convocatoria de concurso para el otorgamiento de una concesión administrativa de dominio público destinada al diseño, construcción, instalación, explotación y mantenimiento de la infraestructura para el suministro eléctrico a buques (Onshore Power Supply) en el puerto de Barcelona por medio de una sociedad concesionaria participada por la Autoridad Portuaria de Barcelona. Exp. 111/2026-SGSJC.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42323",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-B-2026-42323.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural"
+   ],
+   "puntos": 21,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se anuncia la convocatoria de concurso para el otorgamiento de una concesión administrativa de dominio público destinada al diseño, construcción, instalación, explotación y mantenimiento de la infraestructura para el suministro el…",
+   "resumen": "Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "personas emprendedoras, autónomas y pymes"
+   ],
+   "plazo": "un (1) mes desde la publicación",
+   "importe": null
+  },
+  {
    "id": "BOE-B-2026-40880",
    "fecha": "2026-12-14",
    "fuente": "BOE",
@@ -1272,15 +1470,15 @@
    "importe": null
   },
   {
-   "id": "BOCYL-d360c05b5591",
-   "fecha": "2026-12-14",
+   "id": "BOCYL-9b212a295d8a",
+   "fecha": "2026-12-24",
    "fuente": "BOCYL",
    "organismo": "CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
    "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
    "epigrafe": "",
-   "titulo": "ACUERDO 165/2026, de 10 de diciembre, de la Junta de Castilla y León, por el que se declara proyecto industrial prioritario el Plan Industrial de Renault España, S.A. para la fabricación de nuevos vehículos y el montaje de baterías en sus plantas de Valladolid y Palencia durante 2026-2030.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-27.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-27.pdf",
+   "titulo": "ANUNCIO del Servicio Público de Empleo de Castilla y León, relativo al extravío de certificado de profesionalidad SSCS0108-Atención sociosanitaria a personas en el domicilio.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-16.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-16.pdf",
    "ambito": "region",
    "categorias": [
     "empleo",
@@ -1288,105 +1486,12 @@
    ],
    "puntos": 20,
    "tipo": "otro",
-   "titulo_natural": "Se declara proyecto industrial prioritario el Plan Industrial de Renault España, S.A. para la fabricación de nuevos vehículos y el montaje de baterías en sus plantas de Valladolid y Palencia durante 2026-2030",
+   "titulo_natural": "Relativo al extravío de certificado de profesionalidad SSCS0108-Atención sociosanitaria a personas en el domicilio",
    "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
    "a_quien": [
-    "personas emprendedoras, autónomas y pymes",
-    "propietarios y vecinos de la zona"
+    "quien quiera estudiar o formarse"
    ],
-   "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "BOCYL-d5dc205c04cd",
-   "fecha": "2026-12-21",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE ECONOMÍA Y HACIENDA",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "ACUERDO 166/2026, de 17 de diciembre, de la Junta de Castilla y León, por el que se conceden dos avales de la Administración General de la Comunidad de Castilla y León a la Sociedad Pública de Infraestructuras y Medio Ambiente de Castilla y León, S.A., en garantía de un préstamo con el Banco Europeo de Inversiones de treinta y tres millones de euros (proyecto «Water Infrastructure II») y de un préstamo con el Banco de Desarrollo del Consejo de Europa de cuarenta millones de euros (proyecto «Water Treatment in Rural Areas Castilla y León 2026»).",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/21/pdf/BOCYL-D-21122026-244-15.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/21/pdf/BOCYL-D-21122026-244-15.pdf",
-   "ambito": "region",
-   "categorias": [
-    "rural"
-   ],
-   "puntos": 17,
-   "tipo": "otro",
-   "titulo_natural": "Se concede dos avales de la Administración General de la Comunidad de Castilla y León a la Sociedad Pública de Infraestructuras y Medio Ambiente de Castilla y León, S.A., en garantía de un préstamo con el Banco Europeo de Inversio…",
-   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [
-    "ayuntamientos y entidades locales"
-   ],
-   "plazo": null,
-   "importe": "500.000.000 €"
-  },
-  {
-   "id": "BOCYL-98e298e92895",
-   "fecha": "2026-12-21",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE LA PRESIDENCIA",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "EXTRACTO de la Resolución de 18 de diciembre de 2026, de la Vicepresidencia Segunda de la Junta de Castilla y León, por la que se convoca el Bono Alquiler Joven en la Comunidad de Castilla y León.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/21/pdf/BOCYL-D-21122026-244-9.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/21/pdf/BOCYL-D-21122026-244-9.pdf",
-   "ambito": "region",
-   "categorias": [
-    "vivienda"
-   ],
-   "puntos": 16,
-   "tipo": "convocatoria",
-   "titulo_natural": "Se convoca el Bono Alquiler Joven en la Comunidad de Castilla y León",
-   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
-   "a_quien": [],
-   "plazo": null,
-   "importe": "12.635.241,66 €"
-  },
-  {
-   "id": "BOCYL-f84463dd9282",
-   "fecha": "2026-12-17",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE DESREGULACIÓN, FAMILIA Y AYUDAS SOCIALES",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "RESOLUCIÓN de 9 de diciembre de 2026, de la Dirección General de Juventud, por la que se anuncia convocatoria para la selección de proyectos para la realización del programa Campos de Voluntariado Juvenil en Castilla y León para el año 2027.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/17/pdf/BOCYL-D-17122026-242-22.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/17/pdf/BOCYL-D-17122026-242-22.pdf",
-   "ambito": "region",
-   "categorias": [
-    "ayudas"
-   ],
-   "puntos": 16,
-   "tipo": "convocatoria",
-   "titulo_natural": "Se anuncia convocatoria para la selección de proyectos para la realización del programa Campos de Voluntariado Juvenil en Castilla y León para el año 2027",
-   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
-   "a_quien": [
-    "propietarios y vecinos de la zona"
-   ],
-   "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "BOE-A-2026-26414",
-   "fecha": "2026-12-16",
-   "fuente": "BOE",
-   "organismo": "Comunidad de Castilla y León. Convenio",
-   "seccion": "III. Otras disposiciones",
-   "epigrafe": "Comunidad de Castilla y León. Convenio",
-   "titulo": "Resolución de 10 de diciembre de 2026, de la Secretaría de Estado de Turismo, por la que se publica la segunda Adenda de prórroga y modificación del Convenio con la Junta de Castilla y León y la Diputación de León, para la ejecución del Plan de Sostenibilidad Turística en la montaña de Riaño.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26414",
-   "pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-A-2026-26414.pdf",
-   "ambito": "region",
-   "categorias": [
-    "turismo"
-   ],
-   "puntos": 16,
-   "tipo": "otro",
-   "titulo_natural": "Se publica la segunda Adenda de prórroga y modificación del Convenio con la Junta de Castilla y León y la Diputación de León, para la ejecución del Plan de Sostenibilidad Turística en la montaña de Riaño",
-   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [],
-   "plazo": "cinco días hábiles desde la publicación; hasta el 12 de diciembre de 2024",
+   "plazo": "30 días hábiles desde la publicación",
    "importe": null
   }
  ]
