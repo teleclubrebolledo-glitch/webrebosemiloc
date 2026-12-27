@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-26 11:10",
+ "actualizado": "2026-12-27 11:19",
  "estado_fuentes": {
-  "boe": "ok (539 anuncios leídos)",
+  "boe": "ok (251 anuncios leídos)",
   "bocyl": "ok (28 anuncios leídos)",
   "bopbu": "pendiente: Su servidor solo admite una versión antigua de TLS; falta decidir cómo leerlo sin rebajar la seguridad.",
   "Agronews Castilla y León": "ok (20 noticias leídas)"
@@ -111,30 +111,6 @@
    "importe": "20.775.251,72 €"
   },
   {
-   "id": "BOE-A-2026-27043",
-   "fecha": "2026-12-24",
-   "fuente": "BOE",
-   "organismo": "Impugnación de disposiciones autonómicas",
-   "seccion": "I. Disposiciones generales",
-   "epigrafe": "Impugnación de disposiciones autonómicas",
-   "titulo": "Impugnación de disposiciones autonómicas (título V LOTC) n.º 8599-2026, en relación con el apartado 4.10, exceptuando el inciso «no podrán destinarse los fondos públicos concedidos al amparo de esta convocatoria a actuaciones que impliquen (...) propaganda partidista», de la Orden de 7 de octubre de 2026, de la Consejería de Cultura, Turismo y Deporte de la Junta de Castilla y León, por la que se convocan subvenciones, correspondientes al año 2026, destinadas a financiar la realización de cortometrajes; y en relación con el apartado 4.10, exceptuando el inciso «no podrán destinarse los fondos públicos concedidos al amparo de esta convocatoria a actuaciones que impliquen (...) propaganda partidista», de la Orden de 7 de octubre de 2026, de la Consejería de Cultura, Turismo y Deporte de la Junta de Castilla y León, por la que se convocan subvenciones, correspondientes al año 2026, destinadas a financiar la preproducción, producción y distribución de largometrajes, documentales y de ficción, y pilotos de series de animación y de televisión.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27043",
-   "pdf": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-A-2026-27043.pdf",
-   "ambito": "region",
-   "categorias": [
-    "ayudas",
-    "cultura",
-    "turismo"
-   ],
-   "puntos": 36,
-   "tipo": "convocatoria",
-   "titulo_natural": "Se convocan subvenciones, correspondientes al año 2026, destinadas a financiar la realización de cortometrajes; y en relación con el apartado 4.10, exceptuando el inciso «no podrán destinarse los fondos públicos concedidos al ampa…",
-   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
-   "a_quien": [],
-   "plazo": null,
-   "importe": null
-  },
-  {
    "id": "BOCYL-3c5604cd70f5",
    "fecha": "2026-12-24",
    "fuente": "BOCYL",
@@ -185,6 +161,30 @@
    ],
    "plazo": "un mes desde la publicación",
    "importe": "15.653,22 €"
+  },
+  {
+   "id": "BOE-A-2026-27043",
+   "fecha": "2026-12-24",
+   "fuente": "BOE",
+   "organismo": "Impugnación de disposiciones autonómicas",
+   "seccion": "I. Disposiciones generales",
+   "epigrafe": "Impugnación de disposiciones autonómicas",
+   "titulo": "Impugnación de disposiciones autonómicas (título V LOTC) n.º 8599-2026, en relación con el apartado 4.10, exceptuando el inciso «no podrán destinarse los fondos públicos concedidos al amparo de esta convocatoria a actuaciones que impliquen (...) propaganda partidista», de la Orden de 7 de octubre de 2026, de la Consejería de Cultura, Turismo y Deporte de la Junta de Castilla y León, por la que se convocan subvenciones, correspondientes al año 2026, destinadas a financiar la realización de cortometrajes; y en relación con el apartado 4.10, exceptuando el inciso «no podrán destinarse los fondos públicos concedidos al amparo de esta convocatoria a actuaciones que impliquen (...) propaganda partidista», de la Orden de 7 de octubre de 2026, de la Consejería de Cultura, Turismo y Deporte de la Junta de Castilla y León, por la que se convocan subvenciones, correspondientes al año 2026, destinadas a financiar la preproducción, producción y distribución de largometrajes, documentales y de ficción, y pilotos de series de animación y de televisión.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27043",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-A-2026-27043.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "cultura",
+    "turismo"
+   ],
+   "puntos": 36,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se convocan subvenciones, correspondientes al año 2026, destinadas a financiar la realización de cortometrajes; y en relación con el apartado 4.10, exceptuando el inciso «no podrán destinarse los fondos públicos concedidos al ampa…",
+   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [],
+   "plazo": null,
+   "importe": null
   },
   {
    "id": "BOCYL-8ce4b773d4d3",
