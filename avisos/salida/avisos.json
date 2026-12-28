@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-27 11:19",
+ "actualizado": "2026-12-28 13:30",
  "estado_fuentes": {
-  "boe": "ok (251 anuncios leídos)",
-  "bocyl": "ok (28 anuncios leídos)",
+  "boe": "ok (551 anuncios leídos)",
+  "bocyl": "ok (61 anuncios leídos)",
   "bopbu": "pendiente: Su servidor solo admite una versión antigua de TLS; falta decidir cómo leerlo sin rebajar la seguridad.",
   "Agronews Castilla y León": "ok (20 noticias leídas)"
  },
@@ -82,6 +82,31 @@
     "quien quiera estudiar o formarse"
    ],
    "plazo": null,
+   "importe": null
+  },
+  {
+   "id": "BOCYL-60c417700ef3",
+   "fecha": "2026-12-28",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ORDEN AGR/1446/2026, de 18 de diciembre, por la que se modifica la Orden de 30 de abril de 2008, de la Consejería de Medio Ambiente, por la que se concede autorización ambiental a la instalación de fabricación de piensos compuestos para animales de compañía y acuicultura, ubicada en el término municipal de Modúbar de la Emparedada (Burgos), titularidad de «Skretting España, S.A.» como consecuencia de la modificación no sustancial 10 (MNS 10). Expte.: 179-26-MNSBU.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-25.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-25.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "rural",
+    "cultura"
+   ],
+   "puntos": 38,
+   "tipo": "ambiental",
+   "titulo_natural": "Se modifica la Orden de 30 de abril de 2008, de la Consejería de Medio Ambiente, por la que se concede autorización ambiental a la instalación de fabricación de piensos compuestos para animales de compañía y acuicultura, ubicada e…",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Afecta al entorno: conviene leer qué se va a hacer, dónde y si se puede alegar.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
    "importe": null
   },
   {
@@ -210,6 +235,59 @@
    ],
    "plazo": null,
    "importe": null
+  },
+  {
+   "id": "BOCYL-57aa4f2a614e",
+   "fecha": "2026-12-28",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 15 de diciembre de 2026, de la Delegación Territorial de Palencia, por la que se conceden subvenciones destinadas a entidades locales con una población inferior a 20.000 habitantes, para financiar actuaciones en bienes muebles integrantes del Patrimonio Cultural de Castilla y León, para el año 2026.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-16.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-16.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "cultura",
+    "turismo"
+   ],
+   "puntos": 35,
+   "tipo": "otro",
+   "titulo_natural": "Se concede subvenciones destinadas a entidades locales con una población inferior a 20.000 habitantes, para financiar actuaciones en bienes muebles integrantes del Patrimonio Cultural de Castilla y León, para el año 2026",
+   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "ayuntamientos y entidades locales"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": "50.000,00 €"
+  },
+  {
+   "id": "BOCYL-4f833d95f9d3",
+   "fecha": "2026-12-28",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 10 de diciembre de 2026, de la Delegación Territorial de Salamanca, por la que se resuelve el procedimiento de concesión de subvenciones destinadas a entidades locales con una población inferior a 20.000 habitantes, para financiar actuaciones en bienes inmuebles integrantes del Patrimonio Cultural de Castilla y León, para el año 2026.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-18.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-18.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "cultura",
+    "turismo"
+   ],
+   "puntos": 35,
+   "tipo": "otro",
+   "titulo_natural": "Se resuelve el procedimiento de concesión de subvenciones destinadas a entidades locales con una población inferior a 20.000 habitantes, para financiar actuaciones en bienes inmuebles integrantes del Patrimonio Cultural de Castill…",
+   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "ayuntamientos y entidades locales",
+    "propietarios y vecinos de la zona"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": "38.000,00 €"
   },
   {
    "id": "BOCYL-a62e97037131",
@@ -385,6 +463,58 @@
    "importe": null
   },
   {
+   "id": "BOCYL-522d1e373c06",
+   "fecha": "2026-12-28",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 30 de octubre de 2026, por la que se concede el pago de las solicitudes del 2023 de la intervención medioambiental y climática de gestión sostenible de superficies forrajeras pastables y apoyo a los sistemas tradicionales de pastoreo trashumante, Resolución n.º 8/2023, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común de España para el período 2023-2027, convocada por la Orden de 27 de febrero de 2023, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 677980.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-8.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-8.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 30,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 30 de octubre de 2026, por la que se concede el pago de las solicitudes del 2023 de la intervención medioambiental y climática de gestión soste…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-0923581f8bb3",
+   "fecha": "2026-12-28",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes del 2024 de la intervención medioambiental y climática de gestión sostenible de superficies forrajeras pastables y apoyo a los sistemas tradicionales de pastoreo trashumante, Resolución n.º 5/2024, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común de España para el período 2023-2027, convocada por la Orden de 29 de enero de 2024, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 740595.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-12.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-12.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 30,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes del 2024 de la intervención medioambiental y climática de gestión sos…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
    "id": "BOCYL-807683a7cd31",
    "fecha": "2026-12-22",
    "fuente": "BOCYL",
@@ -480,6 +610,162 @@
     "agricultores y ganaderos"
    ],
    "plazo": null,
+   "importe": null
+  },
+  {
+   "id": "BOCYL-7f0648064ec9",
+   "fecha": "2026-12-28",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de beneficiarios incluidos en la Resolución de 10 de diciembre de 2026, por la que se acuerda la concesión de los pagos directos correspondientes a la solicitud única del año 2025, en el marco de las intervenciones incluidas en el Plan Estratégico de la Política Agraria Común (PEPAC) del Reino de España 2023-2027 financiadas con cargo al Fondo FEAGA de la Unión Europea, en lo que respecta al pago de la ayuda básica a la renta para la sostenibilidad, la ayuda redistributiva complementaria a la renta para la sostenibilidad, la ayuda complementaria a la renta para jóvenes agricultores y agricultoras, de los regímenes en favor del clima y el medio ambiente (ecorregímenes), así como de los pagos directos asociados, convocados por la Orden de 27 de enero de 2025, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 810706.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-9.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-9.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "otro",
+   "titulo_natural": "Se da publicidad a la relación de beneficiarios incluidos en la Resolución de 10 de diciembre de 2026, por la que se acuerda la concesión de los pagos directos correspondientes a la solicitud única del año 2025, en el marco de las…",
+   "resumen": "Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "dos meses desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-8716f8c70d80",
+   "fecha": "2026-12-28",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2023 de la intervención medioambiental y climática de mantenimiento de razas autóctonas puras en peligro de extinción, Resolución n.º 9/2023, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común de España para el período 2023-2027, convocada por la Orden de 27 de febrero de 2023, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 677980.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-10.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-10.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2023 de la intervención medioambiental y climática de mantenimiento d…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-a1263d7d08a5",
+   "fecha": "2026-12-28",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2023 de la intervención medioambiental y climática de aprovechamiento forrajero extensivo mediante pastoreo con ganado ovino y/o caprino, Resolución n.º 15/2023, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común de España para el período 2023-2027, convocada por la Orden de 27 de febrero de 2023, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 677980.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-11.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-11.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2023 de la intervención medioambiental y climática de aprovechamiento…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-cfe95724f169",
+   "fecha": "2026-12-28",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2024 de la intervención medioambiental y climática de mantenimiento de razas autóctonas puras en peligro de extinción, Resolución n.º 7/2024, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común de España para el período 2023-2027, convocada por la Orden de 29 de enero de 2024, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 740595.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-13.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-13.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2024 de la intervención medioambiental y climática de mantenimiento de r…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-246fca0b7100",
+   "fecha": "2026-12-28",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2024 de la intervención de agricultura ecológica, Resolución n.º 8/2024, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común de España para el período 2023-2027, convocada por la Orden de 29 de enero de 2024, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 740595.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-14.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-14.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2024 de la intervención de agricultura ecológica, Resolución n.º 8/20…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-0cd3414c05e2",
+   "fecha": "2026-12-28",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2025 de la intervención medioambiental y climática de aprovechamiento forrajero extensivo mediante pastoreo con ganado ovino y/o caprino, Resolución n.º 6/2025, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común del Reino de España para el período 2023-2027, convocada por la Orden de 27 de enero de 2025, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 810706.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-15.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-15.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2025 de la intervención medioambiental y climática de aprovechamiento…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
+   "plazo": "un mes desde la publicación",
    "importe": null
   },
   {
@@ -739,6 +1025,31 @@
     "agricultores y ganaderos"
    ],
    "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-1e8a94b0092c",
+   "fecha": "2026-12-28",
+   "fuente": "BOCYL",
+   "organismo": "UNIVERSIDAD DE BURGOS",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 21 de diciembre de 2026, de la Secretaría General de la Universidad de Burgos, por la que se ordena la publicación de su presupuesto para el ejercicio económico 2027.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-36.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-36.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "educacion"
+   ],
+   "puntos": 28,
+   "tipo": "otro",
+   "titulo_natural": "Se ordena la publicación de su presupuesto para el ejercicio económico 2027",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "ayuntamientos y entidades locales",
+    "personas emprendedoras, autónomas y pymes"
+   ],
+   "plazo": null,
    "importe": null
   },
   {
@@ -1197,301 +1508,6 @@
     "agricultores y ganaderos"
    ],
    "plazo": "un mes desde la publicación",
-   "importe": null
-  },
-  {
-   "id": "BOE-B-2026-41193",
-   "fecha": "2026-12-16",
-   "fuente": "BOE",
-   "organismo": "",
-   "seccion": "V. Anuncios. - A. Contratación del Sector Público",
-   "epigrafe": "",
-   "titulo": "Anuncio de formalización de contratos de: Dirección General de Carreteras. Objeto: 30.1119/25; AC-508/25 Coordinación en materia de seguridad y salud en las actuaciones de conservación y explotación en la Red de Carreteras del Estado en Madrid, Castilla y León Occidental, Cantabria y Castilla y León Oriental. Expediente: C30259031618.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41193",
-   "pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41193.pdf",
-   "ambito": "region",
-   "categorias": [
-    "rural",
-    "transporte"
-   ],
-   "puntos": 25,
-   "tipo": "licitacion",
-   "titulo_natural": "Anuncio de formalización de contratos de: Dirección General de Carreteras. Objeto: 30.1119/25; AC-508/25 Coordinación en materia de seguridad y salud en las actuaciones de conservación y explotación en la Red de Carreteras del Est…",
-   "resumen": "Es de ámbito Castilla y León. Es una contratación pública: solo interesa a empresas que quieran presentar oferta.",
-   "a_quien": [
-    "personas emprendedoras, autónomas y pymes"
-   ],
-   "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "BOCYL-8e3d55eea9c7",
-   "fecha": "2026-12-14",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "DECRETO 28/2026, de 10 de diciembre, por el que se regula el Registro de Explotaciones Agrarias de Castilla y León.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-2.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-2.pdf",
-   "ambito": "region",
-   "categorias": [
-    "rural",
-    "cultura"
-   ],
-   "puntos": 25,
-   "tipo": "otro",
-   "titulo_natural": "Se regula el Registro de Explotaciones Agrarias de Castilla y León",
-   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [
-    "agricultores y ganaderos",
-    "personas emprendedoras, autónomas y pymes"
-   ],
-   "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "BOE-A-2026-26477",
-   "fecha": "2026-12-17",
-   "fuente": "BOE",
-   "organismo": "Bienes de interés cultural",
-   "seccion": "III. Otras disposiciones",
-   "epigrafe": "Bienes de interés cultural",
-   "titulo": "Resolución de 27 de noviembre de 2026, de la Dirección General de Patrimonio Cultural, de la Consejería de Cultura, Turismo y Deporte, por la que se inicia procedimiento para la declaración de la cestería del castaño en Castilla y León como bien de interés cultural de carácter inmaterial.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26477",
-   "pdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26477.pdf",
-   "ambito": "region",
-   "categorias": [
-    "cultura",
-    "turismo"
-   ],
-   "puntos": 24,
-   "tipo": "otro",
-   "titulo_natural": "Se inicia procedimiento para la declaración de la cestería del castaño en Castilla y León como bien de interés cultural de carácter inmaterial",
-   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [],
-   "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "BOCYL-5e8b423bd79e",
-   "fecha": "2026-12-17",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "ORDEN AGR/1414/2026, de 11 de diciembre, por la que se conceden los Premios Autonómicos Fuentes Claras para la sostenibilidad en municipios pequeños de Castilla y León correspondientes al año 2026.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/17/pdf/BOCYL-D-17122026-242-19.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/17/pdf/BOCYL-D-17122026-242-19.pdf",
-   "ambito": "region",
-   "categorias": [
-    "rural",
-    "cultura"
-   ],
-   "puntos": 24,
-   "tipo": "otro",
-   "titulo_natural": "Se concede los Premios Autonómicos Fuentes Claras para la sostenibilidad en municipios pequeños de Castilla y León correspondientes al año 2026",
-   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [
-    "agricultores y ganaderos",
-    "ayuntamientos y entidades locales"
-   ],
-   "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "RSS-080123ed67d0",
-   "fecha": "2026-12-13",
-   "fuente": "Agronews Castilla y León",
-   "organismo": "Agronews Castilla y León",
-   "seccion": "",
-   "epigrafe": "",
-   "titulo": "El Tribunal de Justicia Europeo sentencia que para cobrar la PAC lo importante es la actividad agraria del solicitante y no las actividades excluidas de sociedades vinculadas",
-   "enlace": "https://www.agronewscastillayleon.com/blog/celia-miravalles/pac-agricultor-sociedad-vinculada/",
-   "pdf": null,
-   "ambito": "region",
-   "categorias": [
-    "rural",
-    "noticias"
-   ],
-   "puntos": 24,
-   "tipo": "noticia",
-   "titulo_natural": "El Tribunal de Justicia Europeo sentencia que para cobrar la PAC lo importante es la actividad agraria del solicitante y no las actividades excluidas de sociedades vinculadas",
-   "resumen": "Es de ámbito Castilla y León. Noticia de un medio: el enlace lleva a la información completa.",
-   "a_quien": [],
-   "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "BOCYL-f14cb584cc7a",
-   "fecha": "2026-12-15",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "RESOLUCIÓN de 10 de diciembre de 2026, de la Dirección General de Deportes, por la que se aprueba la relación de deportistas integrantes del Centro de Tecnificación Deportiva de Balonmano de Castilla y León.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-27.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-27.pdf",
-   "ambito": "region",
-   "categorias": [
-    "cultura",
-    "turismo"
-   ],
-   "puntos": 22,
-   "tipo": "otro",
-   "titulo_natural": "Se aprueba la relación de deportistas integrantes del Centro de Tecnificación Deportiva de Balonmano de Castilla y León",
-   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [],
-   "plazo": "un mes desde la publicación",
-   "importe": null
-  },
-  {
-   "id": "BOCYL-029a97e5dc45",
-   "fecha": "2026-12-11",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "RESOLUCIÓN de 4 de diciembre de 2026, de la Dirección General de Deportes, por la que se aprueba la relación de deportistas integrantes del Centro de Tecnificación Deportiva de Baloncesto de Castilla y León.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-29.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-29.pdf",
-   "ambito": "region",
-   "categorias": [
-    "cultura",
-    "turismo"
-   ],
-   "puntos": 22,
-   "tipo": "otro",
-   "titulo_natural": "Se aprueba la relación de deportistas integrantes del Centro de Tecnificación Deportiva de Baloncesto de Castilla y León",
-   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [],
-   "plazo": "un mes desde la publicación",
-   "importe": null
-  },
-  {
-   "id": "BOE-B-2026-42323",
-   "fecha": "2026-12-24",
-   "fuente": "BOE",
-   "organismo": "",
-   "seccion": "V. Anuncios. - B. Otros anuncios oficiales",
-   "epigrafe": "",
-   "titulo": "Resolución de la Autoridad Portuaria de Barcelona por la que se anuncia la convocatoria de concurso para el otorgamiento de una concesión administrativa de dominio público destinada al diseño, construcción, instalación, explotación y mantenimiento de la infraestructura para el suministro eléctrico a buques (Onshore Power Supply) en el puerto de Barcelona por medio de una sociedad concesionaria participada por la Autoridad Portuaria de Barcelona. Exp. 111/2026-SGSJC.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42323",
-   "pdf": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-B-2026-42323.pdf",
-   "ambito": "nacional",
-   "categorias": [
-    "ayudas",
-    "rural"
-   ],
-   "puntos": 21,
-   "tipo": "convocatoria",
-   "titulo_natural": "Se anuncia la convocatoria de concurso para el otorgamiento de una concesión administrativa de dominio público destinada al diseño, construcción, instalación, explotación y mantenimiento de la infraestructura para el suministro el…",
-   "resumen": "Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
-   "a_quien": [
-    "personas emprendedoras, autónomas y pymes"
-   ],
-   "plazo": "un (1) mes desde la publicación",
-   "importe": null
-  },
-  {
-   "id": "BOE-B-2026-40880",
-   "fecha": "2026-12-14",
-   "fuente": "BOE",
-   "organismo": "",
-   "seccion": "V. Anuncios. - B. Otros anuncios oficiales",
-   "epigrafe": "",
-   "titulo": "Anuncio de la Delegación del Gobierno en Castilla y León por el que se convoca para el levantamiento de actas previas a la ocupación de bienes y derechos afectados por la instalación fotovoltaica San Lorenzo A, de 49,11 MW de potencia instalada, para su hibridación con el parque eólico existente San Lorenzo A, de 48,75 MW, y para una parte de sus infraestructuras de evacuación, en los términos municipales de Castromonte, Peñaflor de Hornija y Torrelobatón en la provincia de Valladolid.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40880",
-   "pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-B-2026-40880.pdf",
-   "ambito": "region",
-   "categorias": [
-    "energia"
-   ],
-   "puntos": 21,
-   "tipo": "convocatoria",
-   "titulo_natural": "Se convoca para el levantamiento de actas previas a la ocupación de bienes y derechos afectados por la instalación fotovoltaica San Lorenzo A, de 49,11 MW de potencia instalada, para su hibridación con el parque eólico existente S…",
-   "resumen": "Es de ámbito Castilla y León. Proyecto: instalación fotovoltaica en la zona de Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
-   "a_quien": [
-    "ayuntamientos y entidades locales",
-    "propietarios y vecinos de la zona"
-   ],
-   "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "BOCYL-70ac731d3df1",
-   "fecha": "2026-12-14",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "ORDEN IEM/1374/2026, de 3 de diciembre, por la que se convoca, para el año 2026, concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales por alumnos de centros educativos no universitarios de la Comunidad de Castilla y León.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-23.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-23.pdf",
-   "ambito": "region",
-   "categorias": [
-    "empleo",
-    "educacion"
-   ],
-   "puntos": 21,
-   "tipo": "convocatoria",
-   "titulo_natural": "Se convoca para el año 2026, concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales por alumnos de centros educativos no universitarios de la Comunidad de Castilla y León",
-   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
-   "a_quien": [
-    "propietarios y vecinos de la zona",
-    "quien quiera estudiar o formarse"
-   ],
-   "plazo": "diez días desde la publicación",
-   "importe": null
-  },
-  {
-   "id": "BOE-B-2026-40541",
-   "fecha": "2026-12-11",
-   "fuente": "BOE",
-   "organismo": "",
-   "seccion": "V. Anuncios. - A. Contratación del Sector Público",
-   "epigrafe": "",
-   "titulo": "Anuncio de formalización de contratos de: Dirección General del Agua. Objeto: Contratación de servicios de mantenimiento, conservación y ayuda a la explotación de las presas de titularidad estatal gestionadas por la Confederación Hidrográfica del Segura, o.a. tt.mm. Varios. Expediente: 07.199-0037/0211.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40541",
-   "pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40541.pdf",
-   "ambito": "nacional",
-   "categorias": [
-    "ayudas",
-    "rural"
-   ],
-   "puntos": 21,
-   "tipo": "licitacion",
-   "titulo_natural": "Anuncio de formalización de contratos de: Dirección General del Agua. Objeto: Contratación de servicios de mantenimiento, conservación y ayuda a la explotación de las presas de titularidad estatal gestionadas por la Confederación…",
-   "resumen": "Es una contratación pública: solo interesa a empresas que quieran presentar oferta.",
-   "a_quien": [
-    "personas emprendedoras, autónomas y pymes"
-   ],
-   "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "BOCYL-9b212a295d8a",
-   "fecha": "2026-12-24",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "ANUNCIO del Servicio Público de Empleo de Castilla y León, relativo al extravío de certificado de profesionalidad SSCS0108-Atención sociosanitaria a personas en el domicilio.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-16.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-16.pdf",
-   "ambito": "region",
-   "categorias": [
-    "empleo",
-    "educacion"
-   ],
-   "puntos": 20,
-   "tipo": "otro",
-   "titulo_natural": "Relativo al extravío de certificado de profesionalidad SSCS0108-Atención sociosanitaria a personas en el domicilio",
-   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [
-    "quien quiera estudiar o formarse"
-   ],
-   "plazo": "30 días hábiles desde la publicación",
    "importe": null
   }
  ]
