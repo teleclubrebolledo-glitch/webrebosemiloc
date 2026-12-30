@@ -1,14 +1,42 @@
 {
- "actualizado": "2026-12-29 12:56",
+ "actualizado": "2026-12-30 12:03",
  "estado_fuentes": {
-  "boe": "ok (603 anuncios leídos)",
-  "bocyl": "ok (23 anuncios leídos)",
+  "boe": "ok (727 anuncios leídos)",
+  "bocyl": "ok (56 anuncios leídos)",
   "bopbu": "pendiente: Su servidor solo admite una versión antigua de TLS; falta decidir cómo leerlo sin rebajar la seguridad.",
-  "Agronews Castilla y León": "sin datos hoy"
+  "Agronews Castilla y León": "ok (20 noticias leídas)"
  },
  "total": 60,
  "aviso": "Resumen automático hecho por un programa, sin inteligencia artificial. Lo que vale es el texto oficial del enlace.",
  "items": [
+  {
+   "id": "BOCYL-222b7f5001e5",
+   "fecha": "2026-12-30",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ORDEN AGR/1453/2026, de 22 de diciembre, por la que se resuelve la convocatoria de subvenciones destinadas a la financiación de actuaciones innovadoras de educación ambiental en Castilla y León.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-18.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-18.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "educacion",
+    "cultura"
+   ],
+   "puntos": 43,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se resuelve la convocatoria de subvenciones destinadas a la financiación de actuaciones innovadoras de educación ambiental en Castilla y León",
+   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "agricultores y ganaderos",
+    "ayuntamientos y entidades locales"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": "328.000 €"
+  },
   {
    "id": "BOCYL-41546e12799f",
    "fecha": "2026-12-23",
@@ -235,6 +263,58 @@
    ],
    "plazo": null,
    "importe": null
+  },
+  {
+   "id": "BOCYL-3ca923bf2984",
+   "fecha": "2026-12-30",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "EXTRACTO de la Resolución de 28 de diciembre de 2026, de la Presidencia del Servicio Público de Empleo de Castilla y León, por la que se convocan becas y ayudas para personas desempleadas que participen en la oferta formativa asociada al Catálogo Nacional de Cualificaciones Profesionales prevista en la Orden EFP/942/2022, de 23 de septiembre, para el año 2027.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-16.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-16.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "empleo",
+    "educacion"
+   ],
+   "puntos": 35,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se convocan becas y ayudas para personas desempleadas que participen en la oferta formativa asociada al Catálogo Nacional de Cualificaciones Profesionales prevista en la Orden EFP/942/2022, de 23 de septiembre, para el año 2027",
+   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "quien quiera estudiar o formarse"
+   ],
+   "plazo": "diez días desde la publicación",
+   "importe": "3.480.000 €"
+  },
+  {
+   "id": "BOCYL-59b054831ff6",
+   "fecha": "2026-12-30",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "EXTRACTO de la Resolución de 28 de diciembre de 2026, de la Presidencia del Servicio Público de Empleo de Castilla y León, por la que se convocan becas y ayudas para personas desempleadas que participen en la oferta formativa prevista en la Orden TMS/368/2019, de 28 de marzo, para el año 2027.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-17.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-17.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "empleo",
+    "educacion"
+   ],
+   "puntos": 35,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se convocan becas y ayudas para personas desempleadas que participen en la oferta formativa prevista en la Orden TMS/368/2019, de 28 de marzo, para el año 2027",
+   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "quien quiera estudiar o formarse"
+   ],
+   "plazo": "diez días desde la publicación",
+   "importe": "1.000.000,00 €"
   },
   {
    "id": "BOCYL-5ead04943576",
@@ -464,6 +544,32 @@
    "importe": "2.645.000,00 €"
   },
   {
+   "id": "BOCYL-4d7f5b38b3d6",
+   "fecha": "2026-12-30",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE EDUCACIÓN",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ORDEN EDU/1458/2026, de 22 de diciembre, por la que se resuelve parcialmente la convocatoria del procedimiento para la habilitación de personal asesor y evaluador del procedimiento abierto con carácter permanente de evaluación y acreditación de competencias profesionales contempladas en la oferta de enseñanzas de formación profesional del sistema educativo de la Comunidad de Castilla y León, adquiridas por la experiencia laboral o vías no formales de formación, efectuada mediante la Orden EDU/1935/2022, de 22 de diciembre.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-34.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-34.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "empleo",
+    "educacion"
+   ],
+   "puntos": 32,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se resuelve parcialmente la convocatoria del procedimiento para la habilitación de personal asesor y evaluador del procedimiento abierto con carácter permanente de evaluación y acreditación de competencias profesionales contemplad…",
+   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "quien quiera estudiar o formarse"
+   ],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
    "id": "BOE-B-2026-40570",
    "fecha": "2026-12-11",
    "fuente": "BOE",
@@ -486,6 +592,57 @@
     "propietarios y vecinos de la zona"
    ],
    "plazo": "UN MES desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-8596c7521169",
+   "fecha": "2026-12-30",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ORDEN AGR/1464/2026, de 23 de diciembre, por la que se establecen las bases reguladoras de las subvenciones destinadas a la mejora de las estructuras de producción de las explotaciones agrarias, en el marco del Plan Estratégico de la Política Agraria Común de España 2023-2027, cofinanciadas por el Fondo Europeo Agrícola de Desarrollo Rural (FEADER).",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-15.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-15.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 30,
+   "tipo": "bases",
+   "titulo_natural": "Se establecen las bases reguladoras de las subvenciones destinadas a la mejora de las estructuras de producción de las explotaciones agrarias, en el marco del Plan Estratégico de la Política Agraria Común de España 2023-2027, cofi…",
+   "resumen": "Son las normas de unas ayudas: sirven para saber con antelación si podrás pedirlas.",
+   "a_quien": [
+    "agricultores y ganaderos",
+    "personas emprendedoras, autónomas y pymes"
+   ],
+   "plazo": null,
+   "importe": null
+  },
+  {
+   "id": "BOCYL-412e5f3679ea",
+   "fecha": "2026-12-30",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ACUERDO de la «Sociedad Pública de Infraestructuras y Medio Ambiente de Castilla y León, S.A. (SOMACYL)», por el que se convoca el procedimiento de selección de arrendatarios de viviendas del edificio situado en la calle Eugenio de Aviraneta n.º 4, de Aranda de Duero (Burgos).",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-26.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-26.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "vivienda"
+   ],
+   "puntos": 30,
+   "tipo": "convocatoria",
+   "titulo_natural": "Se convoca el procedimiento de selección de arrendatarios de viviendas del edificio situado en la calle Eugenio de Aviraneta n.º 4, de Aranda de Duero (Burgos)",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
+   "a_quien": [
+    "propietarios y vecinos de la zona"
+   ],
+   "plazo": "cinco días hábiles desde la publicación",
    "importe": null
   },
   {
@@ -636,6 +793,32 @@
    "titulo_natural": "Se autoriza a la Universidad de Valladolid el cambio de denominación de la «Escuela Técnica Superior de Ingenieros de Telecomunicación» por «Escuela Técnica Superior de Ingeniería de Telecomunicación»",
    "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
    "a_quien": [],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
+   "id": "BOCYL-4419a2731fda",
+   "fecha": "2026-12-30",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2025 de la intervención de agricultura ecológica, Resolución n.º 6/2025, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común del Reino de España para el período 2023-2027, convocada por la Orden de 27 de enero de 2025, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 810706.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-19.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-19.pdf",
+   "ambito": "nacional",
+   "categorias": [
+    "ayudas",
+    "rural",
+    "cultura"
+   ],
+   "puntos": 29,
+   "tipo": "concesion",
+   "titulo_natural": "Se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2025 de la intervención de agricultura ecológica, Resolución n.º 6/20…",
+   "resumen": "Se han concedido ayudas o subvenciones; mira si entre los beneficiarios hay alguien de la zona.",
+   "a_quien": [
+    "agricultores y ganaderos"
+   ],
    "plazo": "un mes desde la publicación",
    "importe": null
   },
@@ -1055,6 +1238,28 @@
    "importe": null
   },
   {
+   "id": "BOCYL-ac8962f58024",
+   "fecha": "2026-12-30",
+   "fuente": "BOCYL",
+   "organismo": "AYUNTAMIENTO DE SOTRESGUDO (BURGOS)",
+   "seccion": "III. ADMINISTRACIÓN LOCAL",
+   "epigrafe": "",
+   "titulo": "RESOLUCIÓN de 20 de noviembre de 2026, de la Alcaldía del Ayuntamiento de Sotresgudo (Burgos), por la que se aprueba la oferta de empleo público para el año 2026. Expte.: 174/2026.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-42.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-42.pdf",
+   "ambito": "provincia",
+   "categorias": [
+    "empleo"
+   ],
+   "puntos": 28,
+   "tipo": "otro",
+   "titulo_natural": "Se aprueba la oferta de empleo público para el año 2026. Expte.: 174/2026",
+   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [],
+   "plazo": "un mes desde la publicación",
+   "importe": null
+  },
+  {
    "id": "BOCYL-600b821361d4",
    "fecha": "2026-12-29",
    "fuente": "BOCYL",
@@ -1315,198 +1520,6 @@
    "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
    "a_quien": [],
    "plazo": "10 días desde la publicación",
-   "importe": null
-  },
-  {
-   "id": "BOCYL-7fd75fb6369a",
-   "fecha": "2026-12-17",
-   "fuente": "BOCYL",
-   "organismo": "CONSEJERÍA DE LA PRESIDENCIA",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "RESOLUCIÓN de 14 de diciembre de 2026, de la Dirección de Administración Local, por la que se crea el puesto de trabajo de Secretaría en la Ledanía Hermandad de Villas de Salas de los Infantes, Castrillo de la Reina, Hacinas y Concejo de Arriba (Burgos), reservado a funcionarios de Administración Local con habilitación de carácter nacional, y se exime de la obligación de mantenerlo.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/17/pdf/BOCYL-D-17122026-242-21.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/17/pdf/BOCYL-D-17122026-242-21.pdf",
-   "ambito": "provincia",
-   "categorias": [
-    "empleo"
-   ],
-   "puntos": 28,
-   "tipo": "otro",
-   "titulo_natural": "Se crea el puesto de trabajo de Secretaría en la Ledanía Hermandad de Villas de Salas de los Infantes, Castrillo de la Reina, Hacinas y Concejo de Arriba (Burgos), reservado a funcionarios de Administración Local con habilitación…",
-   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [
-    "ayuntamientos y entidades locales"
-   ],
-   "plazo": "un mes desde la publicación",
-   "importe": null
-  },
-  {
-   "id": "BOCYL-309326a02cb3",
-   "fecha": "2026-12-16",
-   "fuente": "BOCYL",
-   "organismo": "UNIVERSIDAD DE BURGOS",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "RESOLUCIÓN de 14 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se nombra funcionario de cuerpos docentes universitarios.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-1.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-1.pdf",
-   "ambito": "provincia",
-   "categorias": [
-    "educacion"
-   ],
-   "puntos": 28,
-   "tipo": "otro",
-   "titulo_natural": "Se nombra funcionario de cuerpos docentes universitarios",
-   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [
-    "personas emprendedoras, autónomas y pymes",
-    "propietarios y vecinos de la zona"
-   ],
-   "plazo": "dos meses desde la publicación",
-   "importe": null
-  },
-  {
-   "id": "BOCYL-fbf3f861eba7",
-   "fecha": "2026-12-16",
-   "fuente": "BOCYL",
-   "organismo": "UNIVERSIDAD DE BURGOS",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "RESOLUCIÓN de 14 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se nombra funcionario de cuerpos docentes universitarios.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-2.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-2.pdf",
-   "ambito": "provincia",
-   "categorias": [
-    "educacion"
-   ],
-   "puntos": 28,
-   "tipo": "otro",
-   "titulo_natural": "Se nombra funcionario de cuerpos docentes universitarios",
-   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [
-    "personas emprendedoras, autónomas y pymes",
-    "propietarios y vecinos de la zona"
-   ],
-   "plazo": "dos meses desde la publicación",
-   "importe": null
-  },
-  {
-   "id": "BOCYL-1f81de32101c",
-   "fecha": "2026-12-16",
-   "fuente": "BOCYL",
-   "organismo": "UNIVERSIDAD DE BURGOS",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "RESOLUCIÓN de 14 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se nombra funcionario de cuerpos docentes universitarios.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-3.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-3.pdf",
-   "ambito": "provincia",
-   "categorias": [
-    "educacion"
-   ],
-   "puntos": 28,
-   "tipo": "otro",
-   "titulo_natural": "Se nombra funcionario de cuerpos docentes universitarios",
-   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [
-    "propietarios y vecinos de la zona"
-   ],
-   "plazo": "dos meses desde la publicación",
-   "importe": null
-  },
-  {
-   "id": "BOCYL-06d1a3dcd87d",
-   "fecha": "2026-12-16",
-   "fuente": "BOCYL",
-   "organismo": "UNIVERSIDAD DE BURGOS",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "RESOLUCIÓN de 14 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se nombra funcionario de cuerpos docentes universitarios.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-4.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-4.pdf",
-   "ambito": "provincia",
-   "categorias": [
-    "educacion"
-   ],
-   "puntos": 28,
-   "tipo": "otro",
-   "titulo_natural": "Se nombra funcionario de cuerpos docentes universitarios",
-   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [
-    "propietarios y vecinos de la zona"
-   ],
-   "plazo": "dos meses desde la publicación",
-   "importe": null
-  },
-  {
-   "id": "BOCYL-88f07a67abd8",
-   "fecha": "2026-12-16",
-   "fuente": "BOCYL",
-   "organismo": "UNIVERSIDAD DE BURGOS",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "RESOLUCIÓN de 14 de diciembre de 2026, del Rectorado de la Universidad de Burgos, por la que se nombra funcionario de cuerpos docentes universitarios.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-5.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-5.pdf",
-   "ambito": "provincia",
-   "categorias": [
-    "educacion"
-   ],
-   "puntos": 28,
-   "tipo": "otro",
-   "titulo_natural": "Se nombra funcionario de cuerpos docentes universitarios",
-   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [
-    "propietarios y vecinos de la zona"
-   ],
-   "plazo": "dos meses desde la publicación",
-   "importe": null
-  },
-  {
-   "id": "BOCYL-f0f3de122558",
-   "fecha": "2026-12-11",
-   "fuente": "BOCYL",
-   "organismo": "UNIVERSIDAD DE VALLADOLID",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "RESOLUCIÓN de 9 de diciembre de 2026, conjunta de la Universidad de Valladolid y de la Consejería de Sanidad de la Junta de Castilla y León, por la que se resuelve, parcialmente, la convocatoria de pruebas selectivas para el acceso a la condición de Profesor Permanente Laboral vinculado fijo realizada por Resolución de 6 de junio de 2026.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-4.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-4.pdf",
-   "ambito": "region",
-   "categorias": [
-    "ayudas",
-    "educacion"
-   ],
-   "puntos": 26,
-   "tipo": "convocatoria",
-   "titulo_natural": "Se resuelve parcialmente, la convocatoria de pruebas selectivas para el acceso a la condición de Profesor Permanente Laboral vinculado fijo realizada por Resolución de 6 de junio de 2026",
-   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
-   "a_quien": [],
-   "plazo": "dos meses desde la publicación",
-   "importe": null
-  },
-  {
-   "id": "BOCYL-492ad0d75fb3",
-   "fecha": "2026-12-11",
-   "fuente": "BOCYL",
-   "organismo": "UNIVERSIDAD DE VALLADOLID",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "RESOLUCIÓN de 9 de diciembre de 2026, conjunta de la Universidad de Valladolid y de la Consejería de Sanidad de la Junta de Castilla y León, por la que se resuelve la convocatoria de pruebas selectivas para el acceso a la condición de Profesor Permanente Laboral vinculado fijo realizada por Resolución de 6 de junio de 2026.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-5.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/11/pdf/BOCYL-D-11122026-238-5.pdf",
-   "ambito": "region",
-   "categorias": [
-    "ayudas",
-    "educacion"
-   ],
-   "puntos": 26,
-   "tipo": "convocatoria",
-   "titulo_natural": "Se resuelve la convocatoria de pruebas selectivas para el acceso a la condición de Profesor Permanente Laboral vinculado fijo realizada por Resolución de 6 de junio de 2026",
-   "resumen": "Es de ámbito Castilla y León. Si encaja contigo, mira en el texto oficial quién puede pedirla, el plazo y cómo se solicita.",
-   "a_quien": [],
-   "plazo": "dos meses desde la publicación",
    "importe": null
   }
  ]
