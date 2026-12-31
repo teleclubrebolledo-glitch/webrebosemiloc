@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-30 12:03",
+ "actualizado": "2026-12-31 12:33",
  "estado_fuentes": {
-  "boe": "ok (727 anuncios leídos)",
-  "bocyl": "ok (56 anuncios leídos)",
+  "boe": "ok (507 anuncios leídos)",
+  "bocyl": "ok (15 anuncios leídos)",
   "bopbu": "pendiente: Su servidor solo admite una versión antigua de TLS; falta decidir cómo leerlo sin rebajar la seguridad.",
   "Agronews Castilla y León": "ok (20 noticias leídas)"
  },
@@ -260,6 +260,32 @@
    "resumen": "Afecta a la comarca o a la provincia de Burgos. Cualquiera puede consultar el proyecto y presentar alegaciones dentro del plazo que marca el anuncio.",
    "a_quien": [
     "cualquier persona o entidad interesada (se puede alegar)"
+   ],
+   "plazo": null,
+   "importe": null
+  },
+  {
+   "id": "BOCYL-648f0df12c2e",
+   "fecha": "2026-12-31",
+   "fuente": "BOCYL",
+   "organismo": "CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
+   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "epigrafe": "",
+   "titulo": "CORRECCIÓN de errores de la Resolución de 10 de diciembre de 2026, de la Delegación Territorial de Salamanca, por la que se resuelve el procedimiento de concesión de subvenciones destinadas a entidades locales con una población inferior a 20.000 habitantes, para financiar actuaciones en bienes inmuebles integrantes del Patrimonio Cultural de Castilla y León, para el año 2026.",
+   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/31/pdf/BOCYL-D-31122026-251-3.pdf",
+   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/31/pdf/BOCYL-D-31122026-251-3.pdf",
+   "ambito": "region",
+   "categorias": [
+    "ayudas",
+    "cultura",
+    "turismo"
+   ],
+   "puntos": 35,
+   "tipo": "otro",
+   "titulo_natural": "Se resuelve el procedimiento de concesión de subvenciones destinadas a entidades locales con una población inferior a 20.000 habitantes, para financiar actuaciones en bienes inmuebles integrantes del Patrimonio Cultural de Castill…",
+   "resumen": "Es de ámbito Castilla y León. Lee el texto oficial para ver si te afecta.",
+   "a_quien": [
+    "ayuntamientos y entidades locales"
    ],
    "plazo": null,
    "importe": null
@@ -1498,28 +1524,6 @@
     "personas emprendedoras, autónomas y pymes"
    ],
    "plazo": null,
-   "importe": null
-  },
-  {
-   "id": "BOCYL-6abe87b32521",
-   "fecha": "2026-12-17",
-   "fuente": "BOCYL",
-   "organismo": "UNIVERSIDAD DE BURGOS",
-   "seccion": "I. COMUNIDAD DE CASTILLA Y LEÓN",
-   "epigrafe": "",
-   "titulo": "RESOLUCIÓN de 9 de diciembre de 2026, de la Secretaría General de la Universidad de Burgos, por la que se ordena la publicación de la modificación del Reglamento de Premios Extraordinarios de Doctorado de la Universidad de Burgos.",
-   "enlace": "https://bocyl.jcyl.es/boletines/2026/12/17/pdf/BOCYL-D-17122026-242-15.pdf",
-   "pdf": "https://bocyl.jcyl.es/boletines/2026/12/17/pdf/BOCYL-D-17122026-242-15.pdf",
-   "ambito": "provincia",
-   "categorias": [
-    "educacion"
-   ],
-   "puntos": 28,
-   "tipo": "otro",
-   "titulo_natural": "Se ordena la publicación de la modificación del Reglamento de Premios Extraordinarios de Doctorado de la Universidad de Burgos",
-   "resumen": "Afecta a la comarca o a la provincia de Burgos. Lee el texto oficial para ver si te afecta.",
-   "a_quien": [],
-   "plazo": "10 días desde la publicación",
    "importe": null
   }
  ]
